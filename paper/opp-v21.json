@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "opp-v21",
-  "generated_at": "2026-12-01T22:29:47Z",
+  "generated_at": "2026-12-03T22:25:48Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -19,323 +19,28 @@
   },
   "strategy": null,
   "status": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "filled": true,
     "start_capital": 100000,
     "start_date": "2026-09-14",
-    "cash": 53537.14,
-    "nav": 96184.75,
+    "cash": 54218.88,
+    "nav": 97363.72,
     "benchmark": "SPY",
-    "benchmark_nav": 97372.15,
+    "benchmark_nav": 97389.28,
     "nav_low": null,
     "nav_high": null,
     "unresolved": [],
     "performance_status": "eligible",
     "performance_status_reasons": [],
-    "pending_orders": 23
+    "pending_orders": 0
   },
-  "pending_orders": [
-    {
-      "ticker": "AGX",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "DDOG",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "DXCM",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "FTNT",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "GMED",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "PLTR",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "STRL",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ADI",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.029024,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "FIVE",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.026179,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "LRCX",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.034685,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "NVDA",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.03015,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "PAYC",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.025318,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "QLYS",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.029205,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ROST",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.035543,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "TER",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.033832,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "TPR",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.021747,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "TXN",
-      "name": null,
-      "side": "rebalance",
-      "target_weight": 0.04,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ABBV",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.022702,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "DGII",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.02322,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ELF",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.02196,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "FORM",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.02,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "NTAP",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.009884,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "WTS",
-      "name": null,
-      "side": "buy",
-      "target_weight": 0.031529,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    }
-  ],
-  "orders": {
-    "as_of": "2026-12-01",
-    "order_date": "2026-12-01",
-    "strategy": "opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00",
-    "targets": [
-      {
-        "hold": true,
-        "rank": 18,
-        "ticker": "ROST",
-        "weight": 0.035543
-      },
-      {
-        "rank": 1,
-        "ticker": "PAYC",
-        "weight": 0.025318
-      },
-      {
-        "rank": 2,
-        "ticker": "TER",
-        "weight": 0.033832
-      },
-      {
-        "rank": 3,
-        "ticker": "NVDA",
-        "weight": 0.03015
-      },
-      {
-        "rank": 4,
-        "ticker": "LRCX",
-        "weight": 0.034685
-      },
-      {
-        "rank": 5,
-        "ticker": "FIVE",
-        "weight": 0.026179
-      },
-      {
-        "rank": 6,
-        "ticker": "TXN",
-        "weight": 0.04
-      },
-      {
-        "rank": 7,
-        "ticker": "TPR",
-        "weight": 0.021747
-      },
-      {
-        "rank": 8,
-        "ticker": "ADI",
-        "weight": 0.029024
-      },
-      {
-        "rank": 9,
-        "ticker": "QLYS",
-        "weight": 0.029205
-      },
-      {
-        "rank": 10,
-        "ticker": "ABBV",
-        "weight": 0.022702
-      },
-      {
-        "rank": 11,
-        "ticker": "FORM",
-        "weight": 0.02
-      },
-      {
-        "rank": 12,
-        "ticker": "WTS",
-        "weight": 0.031529
-      },
-      {
-        "rank": 13,
-        "ticker": "DGII",
-        "weight": 0.02322
-      },
-      {
-        "rank": 14,
-        "ticker": "ELF",
-        "weight": 0.02196
-      },
-      {
-        "rank": 15,
-        "ticker": "NTAP",
-        "weight": 0.009884
-      }
-    ]
-  },
+  "pending_orders": [],
+  "orders": null,
   "positions": {
-    "as_of": "2026-12-01",
-    "cash": 53537.14,
+    "as_of": "2026-12-03",
+    "cash": 54218.88,
     "first_order_date": "2026-09-14",
-    "last_fill_date": "2026-11-02",
+    "last_fill_date": "2026-12-02",
     "last_order_date": "2026-12-01",
     "last_rebalance_date": "2026-12-01",
     "nav_history": [
@@ -603,86 +308,91 @@
         "2026-12-01",
         96184.75,
         97372.15
+      ],
+      [
+        "2026-12-02",
+        95853.92,
+        97347.12
+      ],
+      [
+        "2026-12-03",
+        97363.72,
+        97389.28
       ]
     ],
     "positions": {
+      "ABBV": {
+        "dollars_at_fill": 2176.75,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 286.2,
+        "last_price_raw": 285.6,
+        "last_value": 2172.19,
+        "last_value_date": "2026-12-03",
+        "lots": [
+          {
+            "dollars_at_fill": 2176.75,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 286.2
+          }
+        ]
+      },
       "ADI": {
-        "dollars_at_fill": 2822.92,
+        "dollars_at_fill": 3200.57,
         "fill_date": "2026-11-02",
         "fill_price_raw": 412.85,
-        "last_price_raw": 369.19,
-        "last_value": 2524.39,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 365.89,
+        "last_value": 2894.63,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2822.92,
             "fill_date": "2026-11-02",
             "fill_price_raw": 412.85
-          }
-        ]
-      },
-      "AGX": {
-        "dollars_at_fill": 3153.38,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 388.74,
-        "last_price_raw": 309.12,
-        "last_value": 2556.91,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 2637.9,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 388.74
           },
           {
-            "dollars_at_fill": 200.41,
-            "fill_date": "2026-10-01",
-            "fill_price_raw": 379.58
-          },
-          {
-            "dollars_at_fill": 315.07,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 334.12
+            "dollars_at_fill": 377.65,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 351.77
           }
         ]
       },
-      "DDOG": {
-        "dollars_at_fill": 170.14,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 230.27,
-        "last_price_raw": 184.87,
-        "last_value": 136.6,
-        "last_value_date": "2026-12-01",
+      "DGII": {
+        "dollars_at_fill": 2226.42,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 56.87,
+        "last_price_raw": 58.44,
+        "last_value": 2287.88,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 170.14,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 230.27
+            "dollars_at_fill": 2226.42,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 56.87
           }
         ]
       },
-      "DXCM": {
-        "dollars_at_fill": 2791.51,
-        "fill_date": "2026-10-01",
-        "fill_price_raw": 86.23,
-        "last_price_raw": 84.82,
-        "last_value": 2745.86,
-        "last_value_date": "2026-12-01",
+      "ELF": {
+        "dollars_at_fill": 2105.61,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 119.99,
+        "last_price_raw": 125.23,
+        "last_value": 2197.56,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 2791.51,
-            "fill_date": "2026-10-01",
-            "fill_price_raw": 86.23
+            "dollars_at_fill": 2105.61,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 119.99
           }
         ]
       },
       "FIVE": {
-        "dollars_at_fill": 2529.44,
+        "dollars_at_fill": 2805.85,
         "fill_date": "2026-09-15",
         "fill_price_raw": 236.07,
-        "last_price_raw": 213.24,
-        "last_value": 2298.18,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 213.97,
+        "last_value": 2591.41,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2309.93,
@@ -693,56 +403,36 @@
             "dollars_at_fill": 219.51,
             "fill_date": "2026-10-01",
             "fill_price_raw": 221.17
+          },
+          {
+            "dollars_at_fill": 276.41,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 207.26
           }
         ]
       },
-      "FTNT": {
-        "dollars_at_fill": 3502.76,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 172.37,
-        "last_price_raw": 145.5,
-        "last_value": 3242.69,
-        "last_value_date": "2026-12-01",
+      "FORM": {
+        "dollars_at_fill": 1917.67,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 81.24,
+        "last_price_raw": 86.63,
+        "last_value": 2044.9,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 2576.5,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 172.37
-          },
-          {
-            "dollars_at_fill": 926.26,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 126.21
-          }
-        ]
-      },
-      "GMED": {
-        "dollars_at_fill": 2004.94,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 74.69,
-        "last_price_raw": 73.82,
-        "last_value": 1981.85,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 1933.95,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 74.69
-          },
-          {
-            "dollars_at_fill": 70.99,
-            "fill_date": "2026-10-01",
-            "fill_price_raw": 74.41
+            "dollars_at_fill": 1917.67,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 81.24
           }
         ]
       },
       "LRCX": {
-        "dollars_at_fill": 3874.97,
+        "dollars_at_fill": 4147.85,
         "fill_date": "2026-09-15",
         "fill_price_raw": 270.87,
-        "last_price_raw": 207.14,
-        "last_value": 3175.96,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 210.94,
+        "last_value": 3528.48,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2427.17,
@@ -753,16 +443,36 @@
             "dollars_at_fill": 1447.8,
             "fill_date": "2026-11-02",
             "fill_price_raw": 227.56
+          },
+          {
+            "dollars_at_fill": 272.88,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 199.11
+          }
+        ]
+      },
+      "NTAP": {
+        "dollars_at_fill": 947.71,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 167.55,
+        "last_price_raw": 175.19,
+        "last_value": 990.92,
+        "last_value_date": "2026-12-03",
+        "lots": [
+          {
+            "dollars_at_fill": 947.71,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 167.55
           }
         ]
       },
       "NVDA": {
-        "dollars_at_fill": 3063.83,
+        "dollars_at_fill": 3750.51,
         "fill_date": "2026-09-15",
         "fill_price_raw": 212.17,
-        "last_price_raw": 156.67,
-        "last_value": 2276.12,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 150.57,
+        "last_value": 2872.47,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2691.95,
@@ -773,49 +483,44 @@
             "dollars_at_fill": 371.88,
             "fill_date": "2026-11-02",
             "fill_price_raw": 202.06
+          },
+          {
+            "dollars_at_fill": 686.68,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 151.72
           }
         ]
       },
       "PAYC": {
-        "dollars_at_fill": 2490.79,
+        "dollars_at_fill": 2601.5,
         "fill_date": "2026-11-02",
         "fill_price_raw": 266.04,
-        "last_price_raw": 237.42,
-        "last_value": 2226.29,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 248.94,
+        "last_value": 2445.86,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2490.79,
             "fill_date": "2026-11-02",
             "fill_price_raw": 266.04
-          }
-        ]
-      },
-      "PLTR": {
-        "dollars_at_fill": 2214.69,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 172.56,
-        "last_price_raw": 180.55,
-        "last_value": 2317.24,
-        "last_value_date": "2026-12-01",
-        "lots": [
+          },
           {
-            "dollars_at_fill": 2214.69,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 172.56
+            "dollars_at_fill": 110.71,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 247.08
           }
         ]
       },
       "QLYS": {
-        "dollars_at_fill": 2873.19,
+        "dollars_at_fill": 2752.03,
         "fill_date": "2026-11-02",
         "fill_price_raw": 207.6,
-        "last_price_raw": 207.39,
-        "last_value": 2870.28,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 243.7,
+        "last_value": 3230.59,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 2873.19,
+            "dollars_at_fill": 2752.03,
             "fill_date": "2026-11-02",
             "fill_price_raw": 207.6
           }
@@ -825,9 +530,9 @@
         "dollars_at_fill": 3635.23,
         "fill_date": "2026-09-15",
         "fill_price_raw": 226.26,
-        "last_price_raw": 212.78,
-        "last_value": 3418.65,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 206.81,
+        "last_value": 3322.73,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3635.23,
@@ -836,28 +541,13 @@
           }
         ]
       },
-      "STRL": {
-        "dollars_at_fill": 2338.62,
-        "fill_date": "2026-09-15",
-        "fill_price_raw": 459.02,
-        "last_price_raw": 312.41,
-        "last_value": 1591.67,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 2338.62,
-            "fill_date": "2026-09-15",
-            "fill_price_raw": 459.02
-          }
-        ]
-      },
       "TER": {
-        "dollars_at_fill": 3883.83,
+        "dollars_at_fill": 4052.59,
         "fill_date": "2026-09-15",
         "fill_price_raw": 332.85,
-        "last_price_raw": 248.67,
-        "last_value": 3173.05,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 254.92,
+        "last_value": 3431.31,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2573.46,
@@ -868,41 +558,66 @@
             "dollars_at_fill": 1310.37,
             "fill_date": "2026-11-02",
             "fill_price_raw": 261.01
+          },
+          {
+            "dollars_at_fill": 168.76,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 241.0
           }
         ]
       },
       "TPR": {
-        "dollars_at_fill": 2093.65,
+        "dollars_at_fill": 1855.72,
         "fill_date": "2026-09-15",
         "fill_price_raw": 117.11,
-        "last_price_raw": 132.86,
-        "last_value": 2374.52,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 131.94,
+        "last_value": 2090.1,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 2058.88,
+            "dollars_at_fill": 1824.9,
             "fill_date": "2026-09-15",
             "fill_price_raw": 117.11
           },
           {
-            "dollars_at_fill": 34.77,
+            "dollars_at_fill": 30.82,
             "fill_date": "2026-10-01",
             "fill_price_raw": 119.24
           }
         ]
       },
       "TXN": {
-        "dollars_at_fill": 3826.29,
+        "dollars_at_fill": 4052.87,
         "fill_date": "2026-11-02",
         "fill_price_raw": 302.02,
-        "last_price_raw": 295.0,
-        "last_value": 3737.35,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 294.63,
+        "last_value": 3967.03,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3826.29,
             "fill_date": "2026-11-02",
             "fill_price_raw": 302.02
+          },
+          {
+            "dollars_at_fill": 226.58,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 284.85
+          }
+        ]
+      },
+      "WTS": {
+        "dollars_at_fill": 3023.12,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 366.18,
+        "last_price_raw": 372.68,
+        "last_value": 3076.78,
+        "last_value_date": "2026-12-03",
+        "lots": [
+          {
+            "dollars_at_fill": 3023.12,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 366.18
           }
         ]
       }
@@ -1390,6 +1105,226 @@
       "reason": "rebalance opportunity-v2.1-hypothesis1 2026-10-30-close_opportunity-v2_ffb18b2f as_of 2026-10-30",
       "side": "sell",
       "ticker": "VRT"
+    },
+    {
+      "cost": 2.18,
+      "date": "2026-12-02",
+      "dollars": 2176.75,
+      "order_date": "2026-12-01",
+      "price_raw": 286.2,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "ABBV"
+    },
+    {
+      "cost": 0.38,
+      "date": "2026-12-02",
+      "dollars": 377.65,
+      "order_date": "2026-12-01",
+      "price_raw": 351.77,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "ADI"
+    },
+    {
+      "cost": 2.65,
+      "date": "2026-12-02",
+      "dollars": 2648.06,
+      "order_date": "2026-12-01",
+      "price_raw": 320.14,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "AGX"
+    },
+    {
+      "cost": 0.14,
+      "date": "2026-12-02",
+      "dollars": 138.91,
+      "order_date": "2026-12-01",
+      "price_raw": 188.0,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "DDOG"
+    },
+    {
+      "cost": 2.23,
+      "date": "2026-12-02",
+      "dollars": 2226.42,
+      "order_date": "2026-12-01",
+      "price_raw": 56.87,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "DGII"
+    },
+    {
+      "cost": 2.75,
+      "date": "2026-12-02",
+      "dollars": 2754.6,
+      "order_date": "2026-12-01",
+      "price_raw": 85.09,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "DXCM"
+    },
+    {
+      "cost": 2.11,
+      "date": "2026-12-02",
+      "dollars": 2105.61,
+      "order_date": "2026-12-01",
+      "price_raw": 119.99,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "ELF"
+    },
+    {
+      "cost": 0.28,
+      "date": "2026-12-02",
+      "dollars": 276.41,
+      "order_date": "2026-12-01",
+      "price_raw": 207.26,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "FIVE"
+    },
+    {
+      "cost": 1.92,
+      "date": "2026-12-02",
+      "dollars": 1917.67,
+      "order_date": "2026-12-01",
+      "price_raw": 81.24,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "FORM"
+    },
+    {
+      "cost": 3.29,
+      "date": "2026-12-02",
+      "dollars": 3294.84,
+      "order_date": "2026-12-01",
+      "price_raw": 147.84,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "FTNT"
+    },
+    {
+      "cost": 1.97,
+      "date": "2026-12-02",
+      "dollars": 1972.72,
+      "order_date": "2026-12-01",
+      "price_raw": 73.48,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "GMED"
+    },
+    {
+      "cost": 0.27,
+      "date": "2026-12-02",
+      "dollars": 272.88,
+      "order_date": "2026-12-01",
+      "price_raw": 199.11,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "LRCX"
+    },
+    {
+      "cost": 0.95,
+      "date": "2026-12-02",
+      "dollars": 947.71,
+      "order_date": "2026-12-01",
+      "price_raw": 167.55,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "NTAP"
+    },
+    {
+      "cost": 0.69,
+      "date": "2026-12-02",
+      "dollars": 686.68,
+      "order_date": "2026-12-01",
+      "price_raw": 151.72,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "NVDA"
+    },
+    {
+      "cost": 0.11,
+      "date": "2026-12-02",
+      "dollars": 110.71,
+      "order_date": "2026-12-01",
+      "price_raw": 247.08,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "PAYC"
+    },
+    {
+      "cost": 2.36,
+      "date": "2026-12-02",
+      "dollars": 2359.46,
+      "order_date": "2026-12-01",
+      "price_raw": 183.84,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "PLTR"
+    },
+    {
+      "cost": 0.12,
+      "date": "2026-12-02",
+      "dollars": 123.28,
+      "order_date": "2026-12-01",
+      "price_raw": 211.24,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "QLYS"
+    },
+    {
+      "cost": 1.67,
+      "date": "2026-12-02",
+      "dollars": 1669.21,
+      "order_date": "2026-12-01",
+      "price_raw": 327.63,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "STRL"
+    },
+    {
+      "cost": 0.17,
+      "date": "2026-12-02",
+      "dollars": 168.76,
+      "order_date": "2026-12-01",
+      "price_raw": 241.0,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "TER"
+    },
+    {
+      "cost": 0.27,
+      "date": "2026-12-02",
+      "dollars": 267.35,
+      "order_date": "2026-12-01",
+      "price_raw": 131.63,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "TPR"
+    },
+    {
+      "cost": 0.23,
+      "date": "2026-12-02",
+      "dollars": 226.58,
+      "order_date": "2026-12-01",
+      "price_raw": 284.85,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "TXN"
+    },
+    {
+      "cost": 3.02,
+      "date": "2026-12-02",
+      "dollars": 3023.12,
+      "order_date": "2026-12-01",
+      "price_raw": 366.18,
+      "reason": "rebalance opportunity-v2.1-hypothesis1 2026-12-01-close_opportunity-v2_1f208e00 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "WTS"
     }
   ],
   "desk_notes": []

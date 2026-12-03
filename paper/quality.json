@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "quality",
-  "generated_at": "2026-12-01T22:29:47Z",
+  "generated_at": "2026-12-03T22:25:48Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -20,869 +20,35 @@
   },
   "strategy": "Buys the 30 S&P 500 companies that score best on a five-part quality measure of operating margin, return on invested capital, free cash flow margin, low accruals and shareholder yield, in equal weights and rebalanced monthly.",
   "status": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "filled": true,
     "start_capital": 100000,
     "start_date": "2026-09-11",
     "cash": -0.04,
-    "nav": 100247.05,
+    "nav": 98880.09,
     "benchmark": "SPY",
-    "benchmark_nav": 96937.71,
-    "nav_low": null,
-    "nav_high": null,
-    "unresolved": [],
-    "performance_status": "eligible",
-    "performance_status_reasons": [],
-    "pending_orders": 36
-  },
-  "pending_orders": [
-    {
-      "ticker": "AMP",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ARE",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "DECK",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "MCK",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "PYPL",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "TRV",
-      "name": null,
-      "side": "sell",
-      "target_weight": 0.0,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ACGL",
-      "name": "Arch Capital Group",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "AMT",
-      "name": "American Tower",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "BAC",
-      "name": "Bank of America",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "BKNG",
-      "name": "Booking Holdings",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "CCI",
-      "name": "Crown Castle",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "COF",
-      "name": "Capital One",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "CPT",
-      "name": "Camden Property Trust",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "EG",
-      "name": "Everest Group",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ESS",
-      "name": "Essex Property Trust",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "EXR",
-      "name": "Extra Space Storage",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "FICO",
-      "name": "Fair Isaac",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "GDDY",
-      "name": "GoDaddy",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "GM",
-      "name": "General Motors",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "HCA",
-      "name": "HCA Healthcare",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "HIG",
-      "name": "Hartford (The)",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "IT",
-      "name": "Gartner",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "LVS",
-      "name": "Las Vegas Sands",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "MET",
-      "name": "MetLife",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "MTB",
-      "name": "M&T Bank",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "NVR",
-      "name": "NVR, Inc.",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "OMC",
-      "name": "Omnicom Group",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "UDR",
-      "name": "UDR, Inc.",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "ZTS",
-      "name": "Zoetis",
-      "side": "rebalance",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "CTVA",
-      "name": "Corteva",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "DHI",
-      "name": "D. R. Horton",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "INVH",
-      "name": "Invitation Homes",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "LYV",
-      "name": "Live Nation Entertainment",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands",
-      "side": "buy",
-      "target_weight": 0.033333,
-      "order_session": "2026-12-01",
-      "fills_at_close": "2026-12-02",
-      "note": ""
-    }
-  ],
-  "orders": {
-    "as_of": "2026-12-01",
-    "order_date": "2026-12-01",
-    "strategy": "quality v2026-09-13",
-    "targets": [
+    "benchmark_nav": 96954.76,
+    "nav_low": 95556.54,
+    "nav_high": 98880.09,
+    "unresolved": [
       {
-        "close": 36.24,
-        "components": {
-          "accrual": 12.2286,
-          "fcf_margin": 48.0243,
-          "legs_present": 5.0,
-          "op_margin": 69.9426,
-          "roic": 0.1006,
-          "shy": 0.0834
-        },
-        "name": "UDR, Inc.",
-        "rank": 1,
-        "score": 1.96742,
-        "sector": "Real Estate",
-        "ticker": "UDR",
-        "weight": 0.033333
-      },
-      {
-        "close": 157.42,
-        "components": {
-          "accrual": 6.3458,
-          "fcf_margin": 11.3065,
-          "legs_present": 4.0,
-          "op_margin": 11.0848,
-          "roic": null,
-          "shy": 0.0559
-        },
-        "name": "Extra Space Storage",
-        "rank": 2,
-        "score": 1.76603,
-        "sector": "Real Estate",
-        "ticker": "EXR",
-        "weight": 0.033333
-      },
-      {
-        "close": 273.67,
-        "components": {
-          "accrual": 73.2025,
-          "fcf_margin": null,
-          "legs_present": 4.0,
-          "op_margin": 67.4665,
-          "roic": 0.0538,
-          "shy": 0.0377
-        },
-        "name": "Essex Property Trust",
-        "rank": 3,
-        "score": 1.36084,
-        "sector": "Real Estate",
-        "ticker": "ESS",
-        "weight": 0.033333
-      },
-      {
-        "close": 182.54,
-        "components": {
-          "accrual": 1.6399,
-          "fcf_margin": 2.5114,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1161
-        },
-        "name": "Capital One",
-        "rank": 4,
-        "score": 1.02346,
-        "sector": "Financials",
-        "ticker": "COF",
-        "weight": 0.033333
-      },
-      {
-        "close": 135.21,
-        "components": {
-          "accrual": 2.3802,
-          "fcf_margin": 5.6317,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.0673
-        },
-        "name": "Hartford (The)",
-        "rank": 5,
-        "score": 0.93941,
-        "sector": "Financials",
-        "ticker": "HIG",
-        "weight": 0.033333
-      },
-      {
-        "close": 8.26,
-        "components": {
-          "accrual": -0.0188,
-          "fcf_margin": -0.0084,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.2328
-        },
-        "name": "Corteva",
-        "rank": 6,
-        "score": 0.92726,
-        "sector": "Materials",
-        "ticker": "CTVA",
-        "weight": 0.033333
-      },
-      {
-        "close": 79.04,
-        "components": {
-          "accrual": 0.0302,
-          "fcf_margin": 0.2396,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1444
-        },
-        "name": "Zoetis",
-        "rank": 7,
-        "score": 0.91665,
-        "sector": "Health Care",
-        "ticker": "ZTS",
-        "weight": 0.033333
-      },
-      {
-        "close": 209.81,
-        "components": {
-          "accrual": 0.6059,
-          "fcf_margin": 2.3615,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1132
-        },
-        "name": "M&T Bank",
-        "rank": 8,
-        "score": 0.88594,
-        "sector": "Financials",
-        "ticker": "MTB",
-        "weight": 0.033333
-      },
-      {
-        "close": 84.02,
-        "components": {
-          "accrual": 6.6512,
-          "fcf_margin": 10.0291,
-          "legs_present": 5.0,
-          "op_margin": 11.1802,
-          "roic": 0.0835,
-          "shy": -0.0368
-        },
-        "name": "Crown Castle",
-        "rank": 9,
-        "score": 0.82028,
-        "sector": "Real Estate",
-        "ticker": "CCI",
-        "weight": 0.033333
-      },
-      {
-        "close": 179.21,
-        "components": {
-          "accrual": 0.0658,
-          "fcf_margin": 0.2009,
-          "legs_present": 5.0,
-          "op_margin": 0.2033,
-          "roic": 0.9978,
-          "shy": 0.152
-        },
-        "name": "Gartner",
-        "rank": 10,
-        "score": 0.78251,
-        "sector": "Information Technology",
-        "ticker": "IT",
-        "weight": 0.033333
-      },
-      {
-        "close": 100.92,
-        "components": {
-          "accrual": 3.1816,
-          "fcf_margin": 5.0219,
-          "legs_present": 4.0,
-          "op_margin": 2.4192,
-          "roic": null,
-          "shy": 0.0646
-        },
-        "name": "MetLife",
-        "rank": 11,
-        "score": 0.78121,
-        "sector": "Financials",
-        "ticker": "MET",
-        "weight": 0.033333
-      },
-      {
-        "close": 695.31,
-        "components": {
-          "accrual": 0.0935,
-          "fcf_margin": 0.4221,
-          "legs_present": 5.0,
-          "op_margin": 0.4993,
-          "roic": 0.8405,
-          "shy": 0.2049
-        },
-        "name": "Fair Isaac",
-        "rank": 12,
-        "score": 0.75968,
-        "sector": "Information Technology",
-        "ticker": "FICO",
-        "weight": 0.033333
-      },
-      {
-        "close": 105.62,
-        "components": {
-          "accrual": 0.069,
-          "fcf_margin": 0.2998,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1216
-        },
-        "name": "Arch Capital Group",
-        "rank": 13,
-        "score": 0.70701,
-        "sector": "Financials",
-        "ticker": "ACGL",
-        "weight": 0.033333
-      },
-      {
-        "close": 98.04,
-        "components": {
-          "accrual": -27.1103,
-          "fcf_margin": 47.7351,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1179
-        },
-        "name": "Camden Property Trust",
-        "rank": 14,
-        "score": 0.70488,
-        "sector": "Real Estate",
-        "ticker": "CPT",
-        "weight": 0.033333
-      },
-      {
-        "close": 189.09,
-        "components": {
-          "accrual": 0.068,
-          "fcf_margin": 0.032,
-          "legs_present": 4.0,
-          "op_margin": 0.0323,
-          "roic": 10.1397,
-          "shy": null
-        },
-        "name": "Live Nation Entertainment",
-        "rank": 15,
-        "score": 0.6742,
-        "sector": "Communication Services",
-        "ticker": "LYV",
-        "weight": 0.033333
-      },
-      {
-        "close": 424.75,
-        "components": {
-          "accrual": -0.0423,
-          "fcf_margin": 0.0747,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1214
-        },
-        "name": "Everest Group",
-        "rank": 16,
-        "score": 0.67213,
-        "sector": "Financials",
-        "ticker": "EG",
-        "weight": 0.033333
-      },
-      {
-        "close": 5740.34,
-        "components": {
-          "accrual": -0.021,
-          "fcf_margin": 0.0878,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1149
-        },
-        "name": "NVR, Inc.",
-        "rank": 17,
-        "score": 0.61277,
-        "sector": "Consumer Discretionary",
-        "ticker": "NVR",
-        "weight": 0.033333
-      },
-      {
-        "close": 163.28,
-        "components": {
-          "accrual": -0.1623,
-          "fcf_margin": 0.1839,
-          "legs_present": 5.0,
-          "op_margin": 0.4949,
-          "roic": 3.5572,
-          "shy": 0.0501
-        },
-        "name": "Yum! Brands",
-        "rank": 18,
-        "score": 0.58523,
-        "sector": "Consumer Discretionary",
-        "ticker": "YUM",
-        "weight": 0.033333
-      },
-      {
-        "close": 182.17,
-        "components": {
-          "accrual": 2.7358,
-          "fcf_margin": 4.6624,
-          "legs_present": 5.0,
-          "op_margin": 5.8125,
-          "roic": 0.1259,
-          "shy": 0.0488
-        },
-        "name": "American Tower",
-        "rank": 19,
-        "score": 0.57266,
-        "sector": "Real Estate",
-        "ticker": "AMT",
-        "weight": 0.033333
-      },
-      {
-        "close": 48.7,
-        "components": {
-          "accrual": 0.0752,
-          "fcf_margin": 0.3364,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1056
-        },
-        "name": "Bank of America",
-        "rank": 20,
-        "score": 0.55773,
-        "sector": "Financials",
-        "ticker": "BAC",
-        "weight": 0.033333
-      },
-      {
-        "close": 37.86,
-        "components": {
-          "accrual": 0.1378,
-          "fcf_margin": 0.1769,
-          "legs_present": 5.0,
-          "op_margin": 0.2093,
-          "roic": 0.2667,
-          "shy": 0.1636
-        },
-        "name": "Las Vegas Sands",
-        "rank": 21,
-        "score": 0.555,
-        "sector": "Consumer Discretionary",
-        "ticker": "LVS",
-        "weight": 0.033333
-      },
-      {
-        "close": 194.49,
-        "components": {
-          "accrual": 0.1386,
-          "fcf_margin": 0.3449,
-          "legs_present": 5.0,
-          "op_margin": 0.1988,
-          "roic": 0.1259,
-          "shy": 0.2286
-        },
-        "name": "Salesforce",
-        "rank": 22,
-        "score": 0.52057,
-        "sector": "Information Technology",
-        "ticker": "CRM",
-        "weight": 0.033333
-      },
-      {
-        "close": 93.87,
-        "components": {
-          "accrual": -0.0648,
-          "fcf_margin": 0.5994,
-          "legs_present": 4.0,
-          "op_margin": 0.7246,
-          "roic": 1.6151,
-          "shy": null
-        },
-        "name": "Sandisk",
-        "rank": 23,
-        "score": 0.51819,
-        "sector": "Information Technology",
         "ticker": "SNDK",
-        "weight": 0.033333
-      },
-      {
-        "close": 148.16,
-        "components": {
-          "accrual": 0.0187,
-          "fcf_margin": 0.1013,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1037
-        },
-        "name": "D. R. Horton",
-        "rank": 24,
-        "score": 0.51055,
-        "sector": "Consumer Discretionary",
-        "ticker": "DHI",
-        "weight": 0.033333
-      },
-      {
-        "close": 101.5,
-        "components": {
-          "accrual": 0.1565,
-          "fcf_margin": 0.3366,
-          "legs_present": 5.0,
-          "op_margin": 0.2572,
-          "roic": 0.5303,
-          "shy": 0.1238
-        },
-        "name": "GoDaddy",
-        "rank": 25,
-        "score": 0.50774,
-        "sector": "Information Technology",
-        "ticker": "GDDY",
-        "weight": 0.033333
-      },
-      {
-        "close": 27.62,
-        "components": {
-          "accrual": 0.1773,
-          "fcf_margin": 0.4121,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.0987
-        },
-        "name": "Invitation Homes",
-        "rank": 26,
-        "score": 0.50769,
-        "sector": "Real Estate",
-        "ticker": "INVH",
-        "weight": 0.033333
-      },
-      {
-        "close": 85.62,
-        "components": {
-          "accrual": 0.1146,
-          "fcf_margin": 0.0848,
-          "legs_present": 4.0,
-          "op_margin": 0.0255,
-          "roic": null,
-          "shy": 0.1244
-        },
-        "name": "General Motors",
-        "rank": 27,
-        "score": 0.50677,
-        "sector": "Consumer Discretionary",
-        "ticker": "GM",
-        "weight": 0.033333
-      },
-      {
-        "close": 150.78,
-        "components": {
-          "accrual": 0.0847,
-          "fcf_margin": 0.3284,
-          "legs_present": 4.0,
-          "op_margin": 0.3278,
-          "roic": null,
-          "shy": 0.1186
-        },
-        "name": "Booking Holdings",
-        "rank": 28,
-        "score": 0.49659,
-        "sector": "Consumer Discretionary",
-        "ticker": "BKNG",
-        "weight": 0.033333
-      },
-      {
-        "close": 91.58,
-        "components": {
-          "accrual": 0.0957,
-          "fcf_margin": 0.1157,
-          "legs_present": 5.0,
-          "op_margin": 0.0639,
-          "roic": 0.1026,
-          "shy": 0.1779
-        },
-        "name": "Omnicom Group",
-        "rank": 29,
-        "score": 0.49155,
-        "sector": "Communication Services",
-        "ticker": "OMC",
-        "weight": 0.033333
-      },
-      {
-        "close": 466.23,
-        "components": {
-          "accrual": 0.0558,
-          "fcf_margin": 0.0759,
-          "legs_present": 3.0,
-          "op_margin": null,
-          "roic": null,
-          "shy": 0.1011
-        },
-        "name": "HCA Healthcare",
-        "rank": 30,
-        "score": 0.48565,
-        "sector": "Health Care",
-        "ticker": "HCA",
-        "weight": 0.033333
+        "first_missing": "2026-12-03"
       }
-    ]
+    ],
+    "performance_status": "unverified",
+    "performance_status_reasons": [
+      "1 unresolved position with neither a reliable price nor settled, documented proceeds: SNDK (since 2026-12-03)"
+    ],
+    "pending_orders": 0
   },
+  "pending_orders": [],
+  "orders": null,
   "positions": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "cash": -0.04,
     "first_order_date": "2026-09-30",
-    "last_fill_date": "2026-11-02",
+    "last_fill_date": "2026-12-02",
     "last_order_date": "2026-12-01",
     "last_rebalance_date": "2026-12-01",
     "nav_history": [
@@ -1155,131 +321,101 @@
         "2026-12-01",
         100247.05,
         96937.71
+      ],
+      [
+        "2026-12-02",
+        99858.12,
+        96912.79
+      ],
+      [
+        "2026-12-03",
+        98880.09,
+        96954.76
       ]
     ],
     "positions": {
       "ACGL": {
-        "dollars_at_fill": 3086.12,
+        "dollars_at_fill": 3070.5,
         "fill_date": "2026-09-14",
         "fill_price_raw": 97.95,
-        "last_price_raw": 105.62,
-        "last_value": 3327.78,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 104.36,
+        "last_value": 3271.44,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3086.12,
+            "dollars_at_fill": 3070.5,
             "fill_date": "2026-09-14",
             "fill_price_raw": 97.95
           }
         ]
       },
-      "AMP": {
-        "dollars_at_fill": 3437.42,
-        "fill_date": "2026-11-02",
-        "fill_price_raw": 504.31,
-        "last_price_raw": 504.79,
-        "last_value": 3452.4,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 3437.42,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 504.31
-          }
-        ]
-      },
       "AMT": {
-        "dollars_at_fill": 3195.39,
+        "dollars_at_fill": 3181.03,
         "fill_date": "2026-09-14",
         "fill_price_raw": 176.94,
-        "last_price_raw": 182.17,
-        "last_value": 3331.92,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 181.78,
+        "last_value": 3309.85,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3123.31,
+            "dollars_at_fill": 3109.27,
             "fill_date": "2026-09-14",
             "fill_price_raw": 176.94
           },
           {
-            "dollars_at_fill": 72.08,
+            "dollars_at_fill": 71.76,
             "fill_date": "2026-10-01",
             "fill_price_raw": 161.06
           }
         ]
       },
-      "ARE": {
-        "dollars_at_fill": 4011.24,
-        "fill_date": "2026-09-14",
-        "fill_price_raw": 51.96,
-        "last_price_raw": 43.95,
-        "last_value": 3554.5,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 3330.0,
-            "fill_date": "2026-09-14",
-            "fill_price_raw": 51.96
-          },
-          {
-            "dollars_at_fill": 81.26,
-            "fill_date": "2026-10-01",
-            "fill_price_raw": 47.03
-          },
-          {
-            "dollars_at_fill": 599.98,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 42.57
-          }
-        ]
-      },
       "BAC": {
-        "dollars_at_fill": 4007.56,
+        "dollars_at_fill": 3961.63,
         "fill_date": "2026-09-14",
         "fill_price_raw": 59.47,
-        "last_price_raw": 48.7,
-        "last_value": 3382.56,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 47.49,
+        "last_value": 3260.71,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3330.0,
+            "dollars_at_fill": 3291.83,
             "fill_date": "2026-09-14",
             "fill_price_raw": 59.47
           },
           {
-            "dollars_at_fill": 132.07,
+            "dollars_at_fill": 130.56,
             "fill_date": "2026-10-01",
             "fill_price_raw": 53.73
           },
           {
-            "dollars_at_fill": 545.49,
+            "dollars_at_fill": 539.24,
             "fill_date": "2026-11-02",
             "fill_price_raw": 49.57
           }
         ]
       },
       "BKNG": {
-        "dollars_at_fill": 3437.42,
+        "dollars_at_fill": 3381.75,
         "fill_date": "2026-11-02",
         "fill_price_raw": 153.75,
-        "last_price_raw": 150.78,
-        "last_value": 3371.02,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 147.92,
+        "last_value": 3253.52,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3437.42,
+            "dollars_at_fill": 3381.75,
             "fill_date": "2026-11-02",
             "fill_price_raw": 153.75
           }
         ]
       },
       "CCI": {
-        "dollars_at_fill": 2881.72,
+        "dollars_at_fill": 2900.27,
         "fill_date": "2026-09-14",
         "fill_price_raw": 74.17,
-        "last_price_raw": 84.02,
-        "last_value": 3324.93,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 82.8,
+        "last_value": 3295.01,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2774.31,
@@ -1290,16 +426,21 @@
             "dollars_at_fill": 107.41,
             "fill_date": "2026-10-01",
             "fill_price_raw": 66.12
+          },
+          {
+            "dollars_at_fill": 18.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 83.68
           }
         ]
       },
       "COF": {
-        "dollars_at_fill": 3377.44,
+        "dollars_at_fill": 3706.31,
         "fill_date": "2026-09-14",
         "fill_price_raw": 206.68,
-        "last_price_raw": 182.54,
-        "last_value": 2994.97,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 179.46,
+        "last_value": 3267.15,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3330.0,
@@ -1315,41 +456,46 @@
             "dollars_at_fill": 39.98,
             "fill_date": "2026-11-02",
             "fill_price_raw": 210.77
+          },
+          {
+            "dollars_at_fill": 328.87,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 182.88
           }
         ]
       },
       "CPT": {
-        "dollars_at_fill": 3477.12,
+        "dollars_at_fill": 3470.51,
         "fill_date": "2026-09-14",
         "fill_price_raw": 103.83,
-        "last_price_raw": 98.04,
-        "last_value": 3320.82,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 98.3,
+        "last_value": 3323.29,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3330.0,
+            "dollars_at_fill": 3323.67,
             "fill_date": "2026-09-14",
             "fill_price_raw": 103.83
           },
           {
-            "dollars_at_fill": 8.4,
+            "dollars_at_fill": 8.38,
             "fill_date": "2026-10-01",
             "fill_price_raw": 96.62
           },
           {
-            "dollars_at_fill": 138.72,
+            "dollars_at_fill": 138.46,
             "fill_date": "2026-11-02",
             "fill_price_raw": 101.67
           }
         ]
       },
       "CRM": {
-        "dollars_at_fill": 3869.19,
+        "dollars_at_fill": 4269.97,
         "fill_date": "2026-09-14",
         "fill_price_raw": 259.43,
-        "last_price_raw": 194.49,
-        "last_value": 2960.76,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 182.88,
+        "last_value": 3165.03,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3330.0,
@@ -1365,86 +511,101 @@
             "dollars_at_fill": 441.93,
             "fill_date": "2026-11-02",
             "fill_price_raw": 226.18
+          },
+          {
+            "dollars_at_fill": 400.78,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 192.37
           }
         ]
       },
-      "DECK": {
-        "dollars_at_fill": 3267.82,
-        "fill_date": "2026-09-14",
-        "fill_price_raw": 80.54,
-        "last_price_raw": 81.66,
-        "last_value": 3308.55,
-        "last_value_date": "2026-12-01",
+      "CTVA": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 8.16,
+        "last_price_raw": 8.29,
+        "last_value": 3376.5,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3179.19,
-            "fill_date": "2026-09-14",
-            "fill_price_raw": 80.54
-          },
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 8.16
+          }
+        ]
+      },
+      "DHI": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 147.73,
+        "last_price_raw": 147.1,
+        "last_value": 3309.38,
+        "last_value_date": "2026-12-03",
+        "lots": [
           {
-            "dollars_at_fill": 88.63,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 85.0
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 147.73
           }
         ]
       },
       "EG": {
-        "dollars_at_fill": 3129.25,
+        "dollars_at_fill": 2957.71,
         "fill_date": "2026-09-14",
         "fill_price_raw": 379.54,
-        "last_price_raw": 424.75,
-        "last_value": 3502.0,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 417.15,
+        "last_value": 3250.8,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3129.25,
+            "dollars_at_fill": 2957.71,
             "fill_date": "2026-09-14",
             "fill_price_raw": 379.54
           }
         ]
       },
       "ESS": {
-        "dollars_at_fill": 3531.51,
+        "dollars_at_fill": 3325.15,
         "fill_date": "2026-09-14",
         "fill_price_raw": 275.73,
-        "last_price_raw": 273.67,
-        "last_value": 3548.53,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 274.04,
+        "last_value": 3345.69,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3183.01,
+            "dollars_at_fill": 2997.01,
             "fill_date": "2026-09-14",
             "fill_price_raw": 275.73
           },
           {
-            "dollars_at_fill": 348.5,
+            "dollars_at_fill": 328.14,
             "fill_date": "2026-11-02",
             "fill_price_raw": 265.56
           }
         ]
       },
       "EXR": {
-        "dollars_at_fill": 3042.18,
+        "dollars_at_fill": 2879.84,
         "fill_date": "2026-09-14",
         "fill_price_raw": 139.4,
-        "last_price_raw": 157.42,
-        "last_value": 3475.83,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 160.64,
+        "last_value": 3357.65,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3042.18,
+            "dollars_at_fill": 2879.84,
             "fill_date": "2026-09-14",
             "fill_price_raw": 139.4
           }
         ]
       },
       "FICO": {
-        "dollars_at_fill": 4277.5,
+        "dollars_at_fill": 4351.91,
         "fill_date": "2026-09-14",
         "fill_price_raw": 1001.5,
-        "last_price_raw": 695.31,
-        "last_value": 3306.68,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 663.2,
+        "last_value": 3226.06,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3330.0,
@@ -1460,16 +621,21 @@
             "dollars_at_fill": 8.7,
             "fill_date": "2026-11-02",
             "fill_price_raw": 724.19
+          },
+          {
+            "dollars_at_fill": 74.41,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 684.55
           }
         ]
       },
       "GDDY": {
-        "dollars_at_fill": 3082.0,
+        "dollars_at_fill": 3360.58,
         "fill_date": "2026-09-14",
         "fill_price_raw": 104.47,
-        "last_price_raw": 101.5,
-        "last_value": 2997.77,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 98.15,
+        "last_value": 3163.52,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3036.8,
@@ -1480,16 +646,21 @@
             "dollars_at_fill": 45.2,
             "fill_date": "2026-10-01",
             "fill_price_raw": 96.98
+          },
+          {
+            "dollars_at_fill": 278.58,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 103.3
           }
         ]
       },
       "GM": {
-        "dollars_at_fill": 3327.0,
+        "dollars_at_fill": 3522.04,
         "fill_date": "2026-09-14",
         "fill_price_raw": 87.16,
-        "last_price_raw": 85.62,
-        "last_value": 3278.62,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 81.58,
+        "last_value": 3318.29,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3220.04,
@@ -1500,71 +671,96 @@
             "dollars_at_fill": 106.96,
             "fill_date": "2026-10-01",
             "fill_price_raw": 79.31
+          },
+          {
+            "dollars_at_fill": 195.04,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 81.86
           }
         ]
       },
       "HCA": {
-        "dollars_at_fill": 3127.25,
+        "dollars_at_fill": 3095.29,
         "fill_date": "2026-09-14",
         "fill_price_raw": 425.49,
-        "last_price_raw": 466.23,
-        "last_value": 3433.0,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 461.93,
+        "last_value": 3366.57,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3127.25,
+            "dollars_at_fill": 3095.29,
             "fill_date": "2026-09-14",
             "fill_price_raw": 425.49
           }
         ]
       },
       "HIG": {
-        "dollars_at_fill": 3486.44,
+        "dollars_at_fill": 3327.69,
         "fill_date": "2026-09-14",
         "fill_price_raw": 137.59,
-        "last_price_raw": 135.21,
-        "last_value": 3436.05,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 134.15,
+        "last_value": 3269.85,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3330.0,
+            "dollars_at_fill": 3178.37,
             "fill_date": "2026-09-14",
             "fill_price_raw": 137.59
           },
           {
-            "dollars_at_fill": 97.52,
+            "dollars_at_fill": 93.08,
             "fill_date": "2026-10-01",
             "fill_price_raw": 125.74
           },
           {
-            "dollars_at_fill": 58.92,
+            "dollars_at_fill": 56.24,
             "fill_date": "2026-11-02",
             "fill_price_raw": 135.52
           }
         ]
       },
+      "INVH": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 27.96,
+        "last_price_raw": 27.55,
+        "last_value": 3274.81,
+        "last_value_date": "2026-12-03",
+        "lots": [
+          {
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 27.96
+          }
+        ]
+      },
       "IT": {
-        "dollars_at_fill": 2884.96,
+        "dollars_at_fill": 3528.92,
         "fill_date": "2026-09-14",
         "fill_price_raw": 197.07,
-        "last_price_raw": 179.21,
-        "last_value": 2623.5,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 185.0,
+        "last_value": 3357.84,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 2884.96,
             "fill_date": "2026-09-14",
             "fill_price_raw": 197.07
+          },
+          {
+            "dollars_at_fill": 643.96,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 183.4
           }
         ]
       },
       "LVS": {
-        "dollars_at_fill": 3736.21,
+        "dollars_at_fill": 3786.49,
         "fill_date": "2026-09-14",
         "fill_price_raw": 42.4,
-        "last_price_raw": 37.86,
-        "last_value": 3413.1,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 35.59,
+        "last_value": 3257.65,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3330.0,
@@ -1580,51 +776,56 @@
             "dollars_at_fill": 147.34,
             "fill_date": "2026-11-02",
             "fill_price_raw": 38.2
+          },
+          {
+            "dollars_at_fill": 50.28,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 36.38
           }
         ]
       },
-      "MCK": {
-        "dollars_at_fill": 3142.44,
-        "fill_date": "2026-09-14",
-        "fill_price_raw": 910.95,
-        "last_price_raw": 1044.6801,
-        "last_value": 3603.76,
-        "last_value_date": "2026-12-01",
+      "LYV": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 190.51,
+        "last_price_raw": 189.4,
+        "last_value": 3304.19,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3142.44,
-            "fill_date": "2026-09-14",
-            "fill_price_raw": 910.95
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 190.51
           }
         ]
       },
       "MET": {
-        "dollars_at_fill": 3337.68,
+        "dollars_at_fill": 3209.05,
         "fill_date": "2026-09-14",
         "fill_price_raw": 97.75,
-        "last_price_raw": 100.92,
-        "last_value": 3463.54,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 99.48,
+        "last_value": 3282.54,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3254.09,
+            "dollars_at_fill": 3128.68,
             "fill_date": "2026-09-14",
             "fill_price_raw": 97.75
           },
           {
-            "dollars_at_fill": 83.59,
+            "dollars_at_fill": 80.37,
             "fill_date": "2026-11-02",
             "fill_price_raw": 100.94
           }
         ]
       },
       "MTB": {
-        "dollars_at_fill": 3627.97,
+        "dollars_at_fill": 3681.44,
         "fill_date": "2026-09-14",
         "fill_price_raw": 237.82,
-        "last_price_raw": 209.81,
-        "last_value": 3219.32,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 208.37,
+        "last_value": 3276.95,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3330.0,
@@ -1640,16 +841,21 @@
             "dollars_at_fill": 200.62,
             "fill_date": "2026-11-02",
             "fill_price_raw": 224.43
+          },
+          {
+            "dollars_at_fill": 53.47,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 211.74
           }
         ]
       },
       "NVR": {
-        "dollars_at_fill": 3461.26,
+        "dollars_at_fill": 3650.11,
         "fill_date": "2026-09-14",
         "fill_price_raw": 6299.5601,
-        "last_price_raw": 5740.3398,
-        "last_value": 3155.16,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 5646.6699,
+        "last_value": 3290.29,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3229.69,
@@ -1660,86 +866,97 @@
             "dollars_at_fill": 231.57,
             "fill_date": "2026-11-02",
             "fill_price_raw": 6265.1001
+          },
+          {
+            "dollars_at_fill": 188.85,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 5714.29
           }
         ]
       },
       "OMC": {
-        "dollars_at_fill": 3287.51,
+        "dollars_at_fill": 2869.51,
         "fill_date": "2026-09-14",
         "fill_price_raw": 81.07,
-        "last_price_raw": 91.58,
-        "last_value": 3755.28,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 92.27,
+        "last_value": 3302.5,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3247.59,
+            "dollars_at_fill": 2834.67,
             "fill_date": "2026-09-14",
             "fill_price_raw": 81.07
           },
           {
-            "dollars_at_fill": 39.92,
+            "dollars_at_fill": 34.84,
             "fill_date": "2026-10-01",
             "fill_price_raw": 74.7
           }
         ]
       },
-      "PYPL": {
-        "dollars_at_fill": 3165.73,
-        "fill_date": "2026-09-14",
-        "fill_price_raw": 54.03,
-        "last_price_raw": 59.64,
-        "last_value": 3494.43,
-        "last_value_date": "2026-12-01",
+      "SNDK": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 90.07,
+        "last_price_raw": 90.07,
+        "last_value": 3323.55,
+        "last_value_date": "2026-12-02",
         "lots": [
           {
-            "dollars_at_fill": 3165.73,
-            "fill_date": "2026-09-14",
-            "fill_price_raw": 54.03
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 90.07
           }
-        ]
-      },
-      "TRV": {
-        "dollars_at_fill": 3437.42,
-        "fill_date": "2026-11-02",
-        "fill_price_raw": 398.8,
-        "last_price_raw": 400.06,
-        "last_value": 3448.28,
-        "last_value_date": "2026-12-01",
-        "lots": [
-          {
-            "dollars_at_fill": 3437.42,
-            "fill_date": "2026-11-02",
-            "fill_price_raw": 398.8
-          }
-        ]
+        ],
+        "unresolved": {
+          "first_missing": "2026-12-03",
+          "floor": 0.0,
+          "last_print": "2026-12-02",
+          "reason": "the adjusted series no longer covers a lot's fill day, so the ratio cannot be computed"
+        }
       },
       "UDR": {
-        "dollars_at_fill": 3365.77,
+        "dollars_at_fill": 3173.53,
         "fill_date": "2026-09-14",
         "fill_price_raw": 35.37,
-        "last_price_raw": 36.24,
-        "last_value": 3489.42,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 37.07,
+        "last_value": 3365.47,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
-            "dollars_at_fill": 3284.99,
+            "dollars_at_fill": 3097.36,
             "fill_date": "2026-09-14",
             "fill_price_raw": 35.37
           },
           {
-            "dollars_at_fill": 80.78,
+            "dollars_at_fill": 76.17,
             "fill_date": "2026-11-02",
             "fill_price_raw": 35.91
           }
         ]
       },
+      "YUM": {
+        "dollars_at_fill": 3323.55,
+        "fill_date": "2026-12-02",
+        "fill_price_raw": 165.17,
+        "last_price_raw": 166.93,
+        "last_value": 3358.96,
+        "last_value_date": "2026-12-03",
+        "lots": [
+          {
+            "dollars_at_fill": 3323.55,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 165.17
+          }
+        ]
+      },
       "ZTS": {
-        "dollars_at_fill": 3028.72,
+        "dollars_at_fill": 3129.02,
         "fill_date": "2026-09-14",
         "fill_price_raw": 73.67,
-        "last_price_raw": 79.04,
-        "last_value": 3272.62,
-        "last_value_date": "2026-12-01",
+        "last_price_raw": 78.59,
+        "last_value": 3355.05,
+        "last_value_date": "2026-12-03",
         "lots": [
           {
             "dollars_at_fill": 3012.94,
@@ -1750,12 +967,27 @@
             "dollars_at_fill": 15.78,
             "fill_date": "2026-10-01",
             "fill_price_raw": 69.1
+          },
+          {
+            "dollars_at_fill": 100.3,
+            "fill_date": "2026-12-02",
+            "fill_price_raw": 78.0
           }
         ]
       }
     },
     "start_capital": 100000,
-    "start_date": "2026-09-11"
+    "start_date": "2026-09-11",
+    "uncertain_marks": [
+      {
+        "carried": {
+          "SNDK": "unresolved"
+        },
+        "date": "2026-12-03",
+        "nav_high": 98880.09,
+        "nav_low": 95556.54
+      }
+    ]
   },
   "ledger": [
     {
@@ -2706,6 +1938,366 @@
       "price_raw": 83.18,
       "reason": "rebalance quality v2026-09-13 as_of 2026-10-30",
       "side": "sell",
+      "ticker": "ZTS"
+    },
+    {
+      "cost": 0.02,
+      "date": "2026-12-02",
+      "dollars": 16.94,
+      "order_date": "2026-12-01",
+      "price_raw": 106.23,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "ACGL"
+    },
+    {
+      "cost": 3.42,
+      "date": "2026-12-02",
+      "dollars": 3422.17,
+      "order_date": "2026-12-01",
+      "price_raw": 500.37,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "AMP"
+    },
+    {
+      "cost": 0.02,
+      "date": "2026-12-02",
+      "dollars": 15.03,
+      "order_date": "2026-12-01",
+      "price_raw": 182.89,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "AMT"
+    },
+    {
+      "cost": 3.25,
+      "date": "2026-12-02",
+      "dollars": 3247.17,
+      "order_date": "2026-12-01",
+      "price_raw": 40.15,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "ARE"
+    },
+    {
+      "cost": 0.04,
+      "date": "2026-12-02",
+      "dollars": 38.61,
+      "order_date": "2026-12-01",
+      "price_raw": 48.5,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "BAC"
+    },
+    {
+      "cost": 0.05,
+      "date": "2026-12-02",
+      "dollars": 54.82,
+      "order_date": "2026-12-01",
+      "price_raw": 151.4,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "BKNG"
+    },
+    {
+      "cost": 0.02,
+      "date": "2026-12-02",
+      "dollars": 18.55,
+      "order_date": "2026-12-01",
+      "price_raw": 83.68,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "CCI"
+    },
+    {
+      "cost": 0.33,
+      "date": "2026-12-02",
+      "dollars": 328.87,
+      "order_date": "2026-12-01",
+      "price_raw": 182.88,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "COF"
+    },
+    {
+      "cost": 0.01,
+      "date": "2026-12-02",
+      "dollars": 6.34,
+      "order_date": "2026-12-01",
+      "price_raw": 98.5,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "CPT"
+    },
+    {
+      "cost": 0.4,
+      "date": "2026-12-02",
+      "dollars": 400.78,
+      "order_date": "2026-12-01",
+      "price_raw": 192.37,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "CRM"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 8.16,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "CTVA"
+    },
+    {
+      "cost": 3.3,
+      "date": "2026-12-02",
+      "dollars": 3300.04,
+      "order_date": "2026-12-01",
+      "price_raw": 81.45,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "DECK"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 147.73,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "DHI"
+    },
+    {
+      "cost": 0.19,
+      "date": "2026-12-02",
+      "dollars": 193.13,
+      "order_date": "2026-12-01",
+      "price_raw": 427.32,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "EG"
+    },
+    {
+      "cost": 0.21,
+      "date": "2026-12-02",
+      "dollars": 206.67,
+      "order_date": "2026-12-01",
+      "price_raw": 272.76,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "ESS"
+    },
+    {
+      "cost": 0.19,
+      "date": "2026-12-02",
+      "dollars": 187.72,
+      "order_date": "2026-12-01",
+      "price_raw": 159.32,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "EXR"
+    },
+    {
+      "cost": 0.07,
+      "date": "2026-12-02",
+      "dollars": 74.41,
+      "order_date": "2026-12-01",
+      "price_raw": 684.55,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "FICO"
+    },
+    {
+      "cost": 0.28,
+      "date": "2026-12-02",
+      "dollars": 278.58,
+      "order_date": "2026-12-01",
+      "price_raw": 103.3,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "GDDY"
+    },
+    {
+      "cost": 0.2,
+      "date": "2026-12-02",
+      "dollars": 195.04,
+      "order_date": "2026-12-01",
+      "price_raw": 81.86,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "GM"
+    },
+    {
+      "cost": 0.03,
+      "date": "2026-12-02",
+      "dollars": 34.39,
+      "order_date": "2026-12-01",
+      "price_raw": 456.92,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "HCA"
+    },
+    {
+      "cost": 0.16,
+      "date": "2026-12-02",
+      "dollars": 158.86,
+      "order_date": "2026-12-01",
+      "price_raw": 136.62,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "HIG"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 27.96,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "INVH"
+    },
+    {
+      "cost": 0.64,
+      "date": "2026-12-02",
+      "dollars": 643.96,
+      "order_date": "2026-12-01",
+      "price_raw": 183.4,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "IT"
+    },
+    {
+      "cost": 0.05,
+      "date": "2026-12-02",
+      "dollars": 50.28,
+      "order_date": "2026-12-01",
+      "price_raw": 36.38,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "LVS"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 190.51,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "LYV"
+    },
+    {
+      "cost": 3.64,
+      "date": "2026-12-02",
+      "dollars": 3643.44,
+      "order_date": "2026-12-01",
+      "price_raw": 1055.26,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "MCK"
+    },
+    {
+      "cost": 0.13,
+      "date": "2026-12-02",
+      "dollars": 133.48,
+      "order_date": "2026-12-01",
+      "price_raw": 100.92,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "MET"
+    },
+    {
+      "cost": 0.05,
+      "date": "2026-12-02",
+      "dollars": 53.47,
+      "order_date": "2026-12-01",
+      "price_raw": 211.74,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "MTB"
+    },
+    {
+      "cost": 0.19,
+      "date": "2026-12-02",
+      "dollars": 188.85,
+      "order_date": "2026-12-01",
+      "price_raw": 5714.29,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "NVR"
+    },
+    {
+      "cost": 0.49,
+      "date": "2026-12-02",
+      "dollars": 485.08,
+      "order_date": "2026-12-01",
+      "price_raw": 93.04,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "OMC"
+    },
+    {
+      "cost": 3.46,
+      "date": "2026-12-02",
+      "dollars": 3456.35,
+      "order_date": "2026-12-01",
+      "price_raw": 58.99,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "PYPL"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 90.07,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "SNDK"
+    },
+    {
+      "cost": 3.52,
+      "date": "2026-12-02",
+      "dollars": 3517.06,
+      "order_date": "2026-12-01",
+      "price_raw": 408.04,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "TRV"
+    },
+    {
+      "cost": 0.2,
+      "date": "2026-12-02",
+      "dollars": 201.73,
+      "order_date": "2026-12-01",
+      "price_raw": 36.68,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "sell",
+      "ticker": "UDR"
+    },
+    {
+      "cost": 3.32,
+      "date": "2026-12-02",
+      "dollars": 3323.55,
+      "order_date": "2026-12-01",
+      "price_raw": 165.17,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
+      "ticker": "YUM"
+    },
+    {
+      "cost": 0.1,
+      "date": "2026-12-02",
+      "dollars": 100.3,
+      "order_date": "2026-12-01",
+      "price_raw": 78.0,
+      "reason": "rebalance quality v2026-09-13 as_of 2026-12-01",
+      "side": "buy",
       "ticker": "ZTS"
     }
   ],

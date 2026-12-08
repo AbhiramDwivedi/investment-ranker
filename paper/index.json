@@ -1,6 +1,6 @@
 {
   "schema": "paper-books-public/v1",
-  "generated_at": "2026-12-03T22:25:48Z",
+  "generated_at": "2026-12-08T22:30:06Z",
   "books": [
     {
       "book": "shy",
@@ -11,7 +11,7 @@
     {
       "book": "mom",
       "status": "filled",
-      "performance_status": "unverified",
+      "performance_status": "eligible",
       "file": "paper/mom.json"
     },
     {
@@ -23,7 +23,7 @@
     {
       "book": "quality",
       "status": "filled",
-      "performance_status": "unverified",
+      "performance_status": "eligible",
       "file": "paper/quality.json"
     },
     {

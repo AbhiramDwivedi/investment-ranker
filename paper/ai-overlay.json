@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "ai-overlay",
-  "generated_at": "2026-12-08T22:30:06Z",
+  "generated_at": "2026-12-09T22:23:46Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -22,14 +22,14 @@
   },
   "strategy": "An experimental book in which a language model each month researches the 40 names the opportunity-v2.1 engine ranks highest and buys the 15 it rates highest at fixed weights from 10% down to 4%, holding 2% in cash and rebalancing monthly. A second model checks the research for facts only and never picks a name, and a month that ends with fewer than 15 checked names leaves the book as it was, which before its first trade means all cash.",
   "status": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "filled": false,
     "start_capital": 100000,
     "start_date": "2026-12-01",
     "cash": 100000.0,
     "nav": 100000.0,
     "benchmark": "SPY",
-    "benchmark_nav": 98012.31,
+    "benchmark_nav": 98065.09,
     "nav_low": null,
     "nav_high": null,
     "unresolved": [],
@@ -40,7 +40,7 @@
   "pending_orders": [],
   "orders": null,
   "positions": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cash": 100000.0,
     "nav_history": [
       [
@@ -72,6 +72,11 @@
         "2026-12-08",
         100000.0,
         98012.31
+      ],
+      [
+        "2026-12-09",
+        100000.0,
+        98065.09
       ]
     ],
     "positions": {},

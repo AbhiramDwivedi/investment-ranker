@@ -1,6 +1,6 @@
 {
   "coverage": {
-    "additional_candidates": 17,
+    "additional_candidates": 19,
     "by_sector": {
       "Communication Services": {
         "complete": 1,
@@ -8,9 +8,9 @@
         "ranked": 0
       },
       "Consumer Discretionary": {
-        "complete": 43,
-        "eligible": 73,
-        "ranked": 43
+        "complete": 42,
+        "eligible": 72,
+        "ranked": 42
       },
       "Consumer Staples": {
         "complete": 25,
@@ -38,9 +38,9 @@
         "ranked": 63
       },
       "Information Technology": {
-        "complete": 64,
-        "eligible": 74,
-        "ranked": 64
+        "complete": 65,
+        "eligible": 75,
+        "ranked": 65
       },
       "Materials": {
         "complete": 0,
@@ -78,7 +78,7 @@
   },
   "decisions": [
     {
-      "changed_since_prior": "On Dec. 17, 2026, this name was still being verified.",
+      "changed_since_prior": "The price moved from $299.90 on Dec. 18, 2026, to $299.03, a decline of 0.3%. The opinion and the filing facts are unchanged.",
       "cohort": "v2",
       "company": "Texas Instruments",
       "decisive_facts": [
@@ -131,8 +131,8 @@
       "price": {
         "currency": "USD",
         "independent_check": "pass",
-        "session": "2026-12-18",
-        "value": 299.9
+        "session": "2026-12-21",
+        "value": 299.03
       },
       "rank": 2,
       "scenario": {
@@ -244,15 +244,15 @@
           }
         ],
         "assumptions_version": "valuation-2026-09-13",
-        "base_irr_pct": 7.1,
-        "bear_irr_pct": -20.0,
-        "bull_irr_pct": 27.3,
+        "base_irr_pct": 7.2,
+        "bear_irr_pct": -19.9,
+        "bull_irr_pct": 27.4,
         "hurdle_pct": 12.0,
         "max_entry_price": 263.02,
-        "reverse_requirement": "To earn the 12% hurdle from $299.90, revenue would need to grow 18.8% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 39.2%.",
+        "reverse_requirement": "To earn the 12% hurdle from $299.03, revenue would need to grow 18.6% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 39.0%.",
         "spy_base_assumption_pct": 7.0,
         "stress_classification": "base_below_hurdle",
-        "stress_sentence": "The published base case itself is below the hurdle, so joint stress is not a second test. The moderate joint case returns 0.5% a year against a 12% hurdle. 0 of 60 combinations still clear the hurdle."
+        "stress_sentence": "The published base case itself is below the hurdle, so joint stress is not a second test. The moderate joint case returns 0.6% a year against a 12% hurdle. 1 of 60 combinations still clear the hurdle."
       },
       "sector": "Information Technology",
       "ticker": "TXN",
@@ -263,7 +263,7 @@
       ]
     },
     {
-      "changed_since_prior": "On Dec. 17, 2026, this name was still being verified.",
+      "changed_since_prior": "The price moved from $198.07 on Dec. 18, 2026, to $198.40, a gain of 0.2%. The opinion and the filing facts are unchanged.",
       "cohort": "v2",
       "company": "NetApp",
       "decisive_facts": [
@@ -293,8 +293,8 @@
         }
       ],
       "evidence_review": {
-        "evidence_hash": "sha256:5ddde886bfac57d26fbb88a15f99b7fff0eea4f0c0ed0660218aac456856175b",
-        "model_class": "cached",
+        "evidence_hash": "sha256:19e6ef15f6de4a385a99ec2f394d35a453aa6c960e30b8767d8dbd8bd5837e41",
+        "model_class": "economical",
         "status": "clear"
       },
       "evidence_status": "verified",
@@ -306,18 +306,18 @@
         "Net margin falls below the bear case's 11.3% for two quarters in a row.",
         "Revenue grows more slowly than the bear case's 7.6% a year over four reported quarters.",
         "The diluted share count shrinks more slowly than the bear case's 2.0% a year.",
-        "Reliance on a limited number of critical component suppliers could permanently harm margins if supply or pricing worsens, which is a material but manageable risk.",
-        "Technological shifts in the market could erode demand for its storage products, a durable threat to per-share earnings power.",
-        "Incurring expenses and purchase commitments ahead of benefits could strand costs in a downturn, though this is mostly cyclical rather than permanent."
+        "Reliance on a limited number of critical component suppliers could permanently erode margins and per-share earnings if supply or pricing worsens; this is a meaningful risk.",
+        "Technological shifts in the market could make the product line less competitive, a durable threat to earnings power that merits monitoring.",
+        "Dependence on large recurring customer purchases makes revenue lumpy, though loss of such customers would be a moderate rather than severe permanent impairment."
       ],
       "investment_opinion": "buy_candidate",
-      "main_downside": "Cash flow partly rests on reversible working-capital items, as payables rose and receivables collections helped, while cash conversion year to date weakened and inventories built.",
+      "main_downside": "Cash strength may lean on reversible working capital, since payables rose and receivable collections helped year to date while cash conversion weakened versus the prior year.",
       "next_event": null,
       "price": {
         "currency": "USD",
         "independent_check": "pass",
-        "session": "2026-12-18",
-        "value": 198.07
+        "session": "2026-12-21",
+        "value": 198.4
       },
       "rank": 3,
       "scenario": {
@@ -327,7 +327,7 @@
             "case": "bear",
             "input": "revenue_growth",
             "source": "assumption",
-            "value": 0.075984
+            "value": 0.075569
           },
           {
             "basis": "Lowest TTM net margin in the prior 5 fiscal years (2023-10-27), below 0.75 x TTM.",
@@ -358,11 +358,11 @@
             "value": 14.248182
           },
           {
-            "basis": "0.5 x same-period consensus revenue growth for the fiscal year ending 2028-04-30 (annualized over 2 yr from reported 2026-04-24, 18 analysts) of 26.2% + 0.5 x assumed 5.0% long-run nominal growth, clamped to [-5.0%, 25.0%].",
+            "basis": "0.5 x same-period consensus revenue growth for the fiscal year ending 2028-04-30 (annualized over 2 yr from reported 2026-04-24, 18 analysts) of 26.1% + 0.5 x assumed 5.0% long-run nominal growth, clamped to [-5.0%, 25.0%].",
             "case": "base",
             "input": "revenue_growth",
             "source": "assumption",
-            "value": 0.155984
+            "value": 0.155569
           },
           {
             "basis": "TTM net margin ended 2026-10-30, held for year 3.",
@@ -397,7 +397,7 @@
             "case": "bull",
             "input": "revenue_growth",
             "source": "assumption",
-            "value": 0.205984
+            "value": 0.205569
           },
           {
             "basis": "Highest TTM net margin in the prior 5 fiscal years (2022-10-28).",
@@ -429,26 +429,26 @@
           }
         ],
         "assumptions_version": "valuation-2026-09-13",
-        "base_irr_pct": 12.2,
+        "base_irr_pct": 12.1,
         "bear_irr_pct": -24.6,
-        "bull_irr_pct": 31.8,
+        "bull_irr_pct": 31.7,
         "hurdle_pct": 12.0,
-        "max_entry_price": 199.26,
-        "reverse_requirement": "To earn the 12% hurdle from $198.07, revenue would need to grow 15.4% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 20.5%.",
+        "max_entry_price": 199.04,
+        "reverse_requirement": "To earn the 12% hurdle from $198.40, revenue would need to grow 15.4% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 20.6%.",
         "spy_base_assumption_pct": 7.0,
         "stress_classification": "fragile",
-        "stress_sentence": "The published base case depends on margin, net share reduction and terminal multiple holding together. The moderate joint case returns 3.9% a year against a 12% hurdle. 6 of 60 combinations still clear the hurdle."
+        "stress_sentence": "The published base case depends on margin, net share reduction and terminal multiple holding together. The moderate joint case returns 3.8% a year against a 12% hurdle. 6 of 60 combinations still clear the hurdle."
       },
       "sector": "Information Technology",
       "ticker": "NTAP",
       "watch_price": null,
       "why_now": [
         "Sales per diluted share rose 21.0% from a year earlier, and operating margin widened by 4.3 percentage points.",
-        "Higher product revenue from all-flash price increases and growing customer demand lifted sales and operating income, with product mix rising and operating income growing faster than revenue."
+        "Higher product revenue from all-flash price increases and growing customer demand lifted sales and operating income, with product mix rising and the segment growing strongly."
       ]
     },
     {
-      "changed_since_prior": "On Dec. 17, 2026, this name was still being verified.",
+      "changed_since_prior": "The price moved from $245.48 on Dec. 18, 2026, to $244.31, a decline of 0.5%. The opinion and the filing facts are unchanged.",
       "cohort": "v2",
       "company": "Teradyne",
       "decisive_facts": [
@@ -501,8 +501,8 @@
       "price": {
         "currency": "USD",
         "independent_check": "pass",
-        "session": "2026-12-18",
-        "value": 245.48
+        "session": "2026-12-21",
+        "value": 244.31
       },
       "rank": 5,
       "scenario": {
@@ -614,15 +614,15 @@
           }
         ],
         "assumptions_version": "valuation-2026-09-13",
-        "base_irr_pct": 29.4,
-        "bear_irr_pct": -12.0,
-        "bull_irr_pct": 41.3,
+        "base_irr_pct": 29.6,
+        "bear_irr_pct": -11.9,
+        "bull_irr_pct": 41.5,
         "hurdle_pct": 12.0,
         "max_entry_price": 378.5,
-        "reverse_requirement": "To earn the 12% hurdle from $245.48, revenue would need to grow 7.3% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 17.8%.",
+        "reverse_requirement": "To earn the 12% hurdle from $244.31, revenue would need to grow 7.1% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 17.7%.",
         "spy_base_assumption_pct": 7.0,
         "stress_classification": "robust",
-        "stress_sentence": "The base case remains above the hurdle after a moderate joint cut to margin, net share reduction and terminal multiple. The moderate joint case returns 20.3% a year against a 12% hurdle. 45 of 60 combinations still clear the hurdle."
+        "stress_sentence": "The base case remains above the hurdle after a moderate joint cut to margin, net share reduction and terminal multiple. The moderate joint case returns 20.5% a year against a 12% hurdle. 46 of 60 combinations still clear the hurdle."
       },
       "sector": "Information Technology",
       "ticker": "TER",
@@ -633,7 +633,192 @@
       ]
     },
     {
-      "changed_since_prior": "On Dec. 17, 2026, this name was still being verified.",
+      "changed_since_prior": "The price moved from $367.15 on Dec. 18, 2026, to $368.22, a gain of 0.3%. The opinion and the filing facts are unchanged.",
+      "cohort": "v2",
+      "company": "Analog Devices",
+      "decisive_facts": [
+        {
+          "as_of": "2026-10-31",
+          "evidence_id": "dv:372c514295c4bffe8902eaa777965cc5",
+          "label": "One-year change in sales per diluted share",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
+          "unit": "percent",
+          "value": 39.8
+        },
+        {
+          "as_of": "2026-10-31",
+          "evidence_id": "dv:ac460f749cf46976a80930cbb08216f1",
+          "label": "One-year change in operating margin",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
+          "unit": "percentage_points",
+          "value": 12.0
+        },
+        {
+          "as_of": "2026-10-31",
+          "evidence_id": "dv:d2612e056a59291104a3031f7d28ddd5",
+          "label": "Free cash flow margin",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
+          "unit": "percent",
+          "value": 35.9
+        }
+      ],
+      "evidence_review": {
+        "evidence_hash": "sha256:c496acd4072cb9300a8ef3a1addca905072280bb54762e3cf0ff03c155c5e5ef",
+        "model_class": "cached",
+        "status": "clear"
+      },
+      "evidence_status": "verified",
+      "horizon_months": [
+        6,
+        36
+      ],
+      "invalidation": [
+        "Net margin falls below the bear case's 15.2% for two quarters in a row.",
+        "Revenue grows more slowly than the bear case's 3.2% a year over four reported quarters.",
+        "The diluted share count shrinks more slowly than the bear case's 0.1% a year.",
+        "Semiconductor cyclicality and overcapacity could sharply compress margins, though the damage to per-share earnings would more likely be deep and cyclical than permanent.",
+        "Tariffs and trade restrictions could durably limit market access or raise costs, a plausible lasting threat whose size the packet does not show.",
+        "Reliance on third-party foundries and suppliers could disrupt supply and lose customers, a potentially serious risk though the packet shows no current disruption."
+      ],
+      "investment_opinion": "watch_below",
+      "main_downside": "The demand surge may be cyclical, with receivables and inventory building and cash conversion weaker than the prior year, so a downturn could expose excess capacity and stock.",
+      "next_event": null,
+      "price": {
+        "currency": "USD",
+        "independent_check": "pass",
+        "session": "2026-12-21",
+        "value": 368.22
+      },
+      "rank": 6,
+      "scenario": {
+        "assumptions": [
+          {
+            "basis": "Base revenue growth 11.2% -8% (bear offset, valuation.json).",
+            "case": "bear",
+            "input": "revenue_growth",
+            "source": "assumption",
+            "value": 0.032307
+          },
+          {
+            "basis": "Lowest TTM net margin in the prior 5 fiscal years (2022-01-29), below 0.75 x TTM.",
+            "case": "bear",
+            "input": "net_margin_3",
+            "source": "reported",
+            "value": 0.151819
+          },
+          {
+            "basis": "Base dilution -1.1% +1% a year (bear offset, valuation.json).",
+            "case": "bear",
+            "input": "annual_dilution",
+            "source": "assumption",
+            "value": -0.001131
+          },
+          {
+            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
+            "case": "bear",
+            "input": "payout_ratio",
+            "source": "reported",
+            "value": 0.417913
+          },
+          {
+            "basis": "max(8, 0.7 x base P/E 30.0).",
+            "case": "bear",
+            "input": "terminal_pe",
+            "source": "assumption",
+            "value": 21.0
+          },
+          {
+            "basis": "0.5 x same-period consensus revenue growth for the fiscal year ending 2028-10-31 (annualized over 2 yr from reported 2026-10-31, 28 analysts) of 17.5% + 0.5 x assumed 5.0% long-run nominal growth, clamped to [-5.0%, 25.0%].",
+            "case": "base",
+            "input": "revenue_growth",
+            "source": "assumption",
+            "value": 0.112307
+          },
+          {
+            "basis": "TTM net margin ended 2026-10-31, held for year 3.",
+            "case": "base",
+            "input": "net_margin_3",
+            "source": "reported",
+            "value": 0.329232
+          },
+          {
+            "basis": "Annualized change in fiscal-year diluted weighted-average shares over 3 years, FY ended 2023-10-28 to FY ended 2026-10-31.",
+            "case": "base",
+            "input": "annual_dilution",
+            "source": "reported",
+            "value": -0.011131
+          },
+          {
+            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
+            "case": "base",
+            "input": "payout_ratio",
+            "source": "reported",
+            "value": 0.417913
+          },
+          {
+            "basis": "Median month-end P/E 54.1 over 5 years clamped to [10, 30].",
+            "case": "base",
+            "input": "terminal_pe",
+            "source": "assumption",
+            "value": 30.0
+          },
+          {
+            "basis": "Base revenue growth 11.2% +5% (bull offset, valuation.json).",
+            "case": "bull",
+            "input": "revenue_growth",
+            "source": "assumption",
+            "value": 0.162307
+          },
+          {
+            "basis": "Highest TTM net margin in the prior 5 fiscal years (2026-10-31).",
+            "case": "bull",
+            "input": "net_margin_3",
+            "source": "reported",
+            "value": 0.329232
+          },
+          {
+            "basis": "Annualized change in fiscal-year diluted weighted-average shares over 3 years, FY ended 2023-10-28 to FY ended 2026-10-31.",
+            "case": "bull",
+            "input": "annual_dilution",
+            "source": "reported",
+            "value": -0.011131
+          },
+          {
+            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
+            "case": "bull",
+            "input": "payout_ratio",
+            "source": "reported",
+            "value": 0.417913
+          },
+          {
+            "basis": "min(35, 1.15 x base P/E 30.0).",
+            "case": "bull",
+            "input": "terminal_pe",
+            "source": "assumption",
+            "value": 34.5
+          }
+        ],
+        "assumptions_version": "valuation-2026-09-13",
+        "base_irr_pct": 7.2,
+        "bear_irr_pct": -32.2,
+        "bull_irr_pct": 17.2,
+        "hurdle_pct": 12.0,
+        "max_entry_price": 323.33,
+        "reverse_requirement": "To earn the 12% hurdle from $368.22, revenue would need to grow 16.2% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 37.6%.",
+        "spy_base_assumption_pct": 7.0,
+        "stress_classification": "base_below_hurdle",
+        "stress_sentence": "The published base case itself is below the hurdle, so joint stress is not a second test. The moderate joint case returns 0.2% a year against a 12% hurdle. 1 of 60 combinations still clear the hurdle."
+      },
+      "sector": "Information Technology",
+      "ticker": "ADI",
+      "watch_price": 323.32,
+      "why_now": [
+        "Sales per diluted share rose 39.8% from a year earlier, and operating margin widened by 12.0 percentage points.",
+        "Broad-based end-market demand, notably AI data center, industrial and automotive content gains, lifted revenue, while gross margin and operating income expanded alongside it."
+      ]
+    },
+    {
+      "changed_since_prior": "The price moved from $348.66 on Dec. 18, 2026, to $349.15, a gain of 0.1%. The opinion and the filing facts are unchanged.",
       "cohort": "v2",
       "company": "Watts Water Technologies",
       "decisive_facts": [
@@ -685,10 +870,10 @@
       "price": {
         "currency": "USD",
         "independent_check": "pass",
-        "session": "2026-12-18",
-        "value": 348.66
+        "session": "2026-12-21",
+        "value": 349.15
       },
-      "rank": 6,
+      "rank": 7,
       "scenario": {
         "assumptions": [
           {
@@ -803,7 +988,7 @@
         "bull_irr_pct": 18.4,
         "hurdle_pct": 12.0,
         "max_entry_price": 313.74,
-        "reverse_requirement": "To earn the 12% hurdle from $348.66, revenue would need to grow 12.2% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 17.8%.",
+        "reverse_requirement": "To earn the 12% hurdle from $349.15, revenue would need to grow 12.3% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 17.8%.",
         "spy_base_assumption_pct": 7.0,
         "stress_classification": "base_below_hurdle",
         "stress_sentence": "The published base case itself is below the hurdle, so joint stress is not a second test. The moderate joint case returns 1.5% a year against a 12% hurdle. 3 of 60 combinations still clear the hurdle."
@@ -815,223 +1000,43 @@
         "Sales per diluted share rose 18.7% from a year earlier, and operating margin widened by 3.2 percentage points.",
         "Organic volume from data center demand and favorable price realization lifted sales, with acquired sales adding further, while operating income also rose beyond the separately disclosed tariff refund."
       ]
-    },
-    {
-      "changed_since_prior": "On Dec. 17, 2026, this name was still being verified.",
-      "cohort": "v2",
-      "company": "Analog Devices",
-      "decisive_facts": [
-        {
-          "as_of": "2026-10-31",
-          "evidence_id": "dv:372c514295c4bffe8902eaa777965cc5",
-          "label": "One-year change in sales per diluted share",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
-          "unit": "percent",
-          "value": 39.8
-        },
-        {
-          "as_of": "2026-10-31",
-          "evidence_id": "dv:ac460f749cf46976a80930cbb08216f1",
-          "label": "One-year change in operating margin",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
-          "unit": "percentage_points",
-          "value": 12.0
-        },
-        {
-          "as_of": "2026-10-31",
-          "evidence_id": "dv:d2612e056a59291104a3031f7d28ddd5",
-          "label": "Free cash flow margin",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
-          "unit": "percent",
-          "value": 35.9
-        }
-      ],
-      "evidence_review": {
-        "evidence_hash": "sha256:c496acd4072cb9300a8ef3a1addca905072280bb54762e3cf0ff03c155c5e5ef",
-        "model_class": "cached",
-        "status": "clear"
-      },
-      "evidence_status": "verified",
-      "horizon_months": [
-        6,
-        36
-      ],
-      "invalidation": [
-        "Net margin falls below the bear case's 15.2% for two quarters in a row.",
-        "Revenue grows more slowly than the bear case's 3.2% a year over four reported quarters.",
-        "The diluted share count shrinks more slowly than the bear case's 0.1% a year.",
-        "Semiconductor cyclicality and overcapacity could sharply compress margins, though the damage to per-share earnings would more likely be deep and cyclical than permanent.",
-        "Tariffs and trade restrictions could durably limit market access or raise costs, a plausible lasting threat whose size the packet does not show.",
-        "Reliance on third-party foundries and suppliers could disrupt supply and lose customers, a potentially serious risk though the packet shows no current disruption."
-      ],
-      "investment_opinion": "watch_below",
-      "main_downside": "The demand surge may be cyclical, with receivables and inventory building and cash conversion weaker than the prior year, so a downturn could expose excess capacity and stock.",
-      "next_event": null,
-      "price": {
-        "currency": "USD",
-        "independent_check": "pass",
-        "session": "2026-12-18",
-        "value": 367.15
-      },
-      "rank": 7,
-      "scenario": {
-        "assumptions": [
-          {
-            "basis": "Base revenue growth 11.2% -8% (bear offset, valuation.json).",
-            "case": "bear",
-            "input": "revenue_growth",
-            "source": "assumption",
-            "value": 0.032307
-          },
-          {
-            "basis": "Lowest TTM net margin in the prior 5 fiscal years (2022-01-29), below 0.75 x TTM.",
-            "case": "bear",
-            "input": "net_margin_3",
-            "source": "reported",
-            "value": 0.151819
-          },
-          {
-            "basis": "Base dilution -1.1% +1% a year (bear offset, valuation.json).",
-            "case": "bear",
-            "input": "annual_dilution",
-            "source": "assumption",
-            "value": -0.001131
-          },
-          {
-            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
-            "case": "bear",
-            "input": "payout_ratio",
-            "source": "reported",
-            "value": 0.417913
-          },
-          {
-            "basis": "max(8, 0.7 x base P/E 30.0).",
-            "case": "bear",
-            "input": "terminal_pe",
-            "source": "assumption",
-            "value": 21.0
-          },
-          {
-            "basis": "0.5 x same-period consensus revenue growth for the fiscal year ending 2028-10-31 (annualized over 2 yr from reported 2026-10-31, 28 analysts) of 17.5% + 0.5 x assumed 5.0% long-run nominal growth, clamped to [-5.0%, 25.0%].",
-            "case": "base",
-            "input": "revenue_growth",
-            "source": "assumption",
-            "value": 0.112307
-          },
-          {
-            "basis": "TTM net margin ended 2026-10-31, held for year 3.",
-            "case": "base",
-            "input": "net_margin_3",
-            "source": "reported",
-            "value": 0.329232
-          },
-          {
-            "basis": "Annualized change in fiscal-year diluted weighted-average shares over 3 years, FY ended 2023-10-28 to FY ended 2026-10-31.",
-            "case": "base",
-            "input": "annual_dilution",
-            "source": "reported",
-            "value": -0.011131
-          },
-          {
-            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
-            "case": "base",
-            "input": "payout_ratio",
-            "source": "reported",
-            "value": 0.417913
-          },
-          {
-            "basis": "Median month-end P/E 54.1 over 5 years clamped to [10, 30].",
-            "case": "base",
-            "input": "terminal_pe",
-            "source": "assumption",
-            "value": 30.0
-          },
-          {
-            "basis": "Base revenue growth 11.2% +5% (bull offset, valuation.json).",
-            "case": "bull",
-            "input": "revenue_growth",
-            "source": "assumption",
-            "value": 0.162307
-          },
-          {
-            "basis": "Highest TTM net margin in the prior 5 fiscal years (2026-10-31).",
-            "case": "bull",
-            "input": "net_margin_3",
-            "source": "reported",
-            "value": 0.329232
-          },
-          {
-            "basis": "Annualized change in fiscal-year diluted weighted-average shares over 3 years, FY ended 2023-10-28 to FY ended 2026-10-31.",
-            "case": "bull",
-            "input": "annual_dilution",
-            "source": "reported",
-            "value": -0.011131
-          },
-          {
-            "basis": "TTM dividends paid / TTM net income ended 2026-10-31.",
-            "case": "bull",
-            "input": "payout_ratio",
-            "source": "reported",
-            "value": 0.417913
-          },
-          {
-            "basis": "min(35, 1.15 x base P/E 30.0).",
-            "case": "bull",
-            "input": "terminal_pe",
-            "source": "assumption",
-            "value": 34.5
-          }
-        ],
-        "assumptions_version": "valuation-2026-09-13",
-        "base_irr_pct": 7.3,
-        "bear_irr_pct": -32.1,
-        "bull_irr_pct": 17.3,
-        "hurdle_pct": 12.0,
-        "max_entry_price": 323.33,
-        "reverse_requirement": "To earn the 12% hurdle from $367.15, revenue would need to grow 16.1% a year with the other base-case inputs held. With base-case growth instead, the year-three net margin would need to reach 37.4%.",
-        "spy_base_assumption_pct": 7.0,
-        "stress_classification": "base_below_hurdle",
-        "stress_sentence": "The published base case itself is below the hurdle, so joint stress is not a second test. The moderate joint case returns 0.3% a year against a 12% hurdle. 1 of 60 combinations still clear the hurdle."
-      },
-      "sector": "Information Technology",
-      "ticker": "ADI",
-      "watch_price": 323.32,
-      "why_now": [
-        "Sales per diluted share rose 39.8% from a year earlier, and operating margin widened by 12.0 percentage points.",
-        "Broad-based end-market demand, notably AI data center, industrial and automotive content gains, lifted revenue, while gross margin and operating income expanded alongside it."
-      ]
     }
   ],
-  "engine_version": "36fab03317402736ba2114205750096274351114",
+  "engine_version": "a3c21eb7f6ccfa25ab8aa07d940ca734c4e05506",
   "freshness": {
     "estimates": "current",
     "filings": "release-aware",
     "prices": "current"
   },
-  "generated_at": "2026-12-19T04:59:59Z",
+  "generated_at": "2026-12-22T04:59:59Z",
   "model_id": "opportunity-v2.1-hypothesis1",
   "no_action_reason": null,
   "resolved_no_action": [
     {
       "deciding_fact": "Evidence review found a thesis failure. The improvement rests on a non-recurring item: Tariff refunds and related interest lifted the latest quarter gross margin and may not repeat, since further refund availability and timing remain uncertain.",
-      "rank": 14,
+      "rank": 12,
       "ticker": "VIAV"
     },
     {
       "deciding_fact": "Evidence review found a thesis failure. The improvement rests on a non-recurring item: A significant limited-edition can promotion with Disney and Home Depot lifted U.S. sales and may not repeat, so the sales gain partly depends on it.",
-      "rank": 45,
+      "rank": 41,
       "ticker": "WDFC"
     },
     {
+      "deciding_fact": "Evidence review found a thesis failure. The improvement rests on a non-recurring item: The net benefit from tariff refunds booked in cost of goods sold and SG&A drove gross profit growth and the operating income improvement.",
+      "rank": 50,
+      "ticker": "WOR"
+    },
+    {
       "deciding_fact": "Evidence review found a thesis failure. The improvement rests on a non-recurring item: Tariff refunds are named as a primary driver of higher operating income and improved operating cash flow.",
-      "rank": 52,
+      "rank": 66,
       "ticker": "SIG"
     }
   ],
-  "run_id": "2026-12-18-close_opportunity-v2_687c2b01",
+  "run_id": "2026-12-21-close_opportunity-v2_0551f4fd",
   "schema": "opportunity-public/v2",
-  "session": "2026-12-18",
-  "source_manifest_sha256": "sha256:687c2b01b439830df4d17ecae5fb8ef45cd8ef5e72da71d0ac15e2a0310ea5dd",
+  "session": "2026-12-21",
+  "source_manifest_sha256": "sha256:0551f4fd8f5b69cb47676b67b650cef38039b528a4ee465eeb34cc46ebeb5488",
   "stale_notice": null,
   "status": "current",
   "strategy_status": "experimental",
@@ -1042,34 +1047,9 @@
         "evidence_review"
       ],
       "rank": 1,
-      "retry_on": "2026-12-21",
-      "state": "data_repair",
-      "ticker": "PAYC"
-    },
-    {
-      "evidence_status": "conflict",
-      "missing": [
-        "independent_price",
-        "reconciliation",
-        "evidence_review",
-        "improvement_mechanism",
-        "impairment_review_completed"
-      ],
-      "rank": 4,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "TPR"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "evidence_review",
-        "organic_growth_check"
-      ],
-      "rank": 9,
-      "retry_on": "2026-12-21",
-      "state": "data_repair",
-      "ticker": "LRCX"
+      "ticker": "PAYC"
     },
     {
       "evidence_status": "incomplete",
@@ -1077,8 +1057,8 @@
         "independent_price",
         "evidence_review"
       ],
-      "rank": 10,
-      "retry_on": "2026-12-21",
+      "rank": 4,
+      "retry_on": null,
       "state": "data_repair",
       "ticker": "ABBV"
     },
@@ -1093,20 +1073,35 @@
         "impairment_review_completed",
         "plausible_assumptions"
       ],
-      "rank": 11,
+      "rank": 8,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "P"
+    },
+    {
+      "evidence_status": "conflict",
+      "missing": [
+        "independent_price",
+        "reconciliation",
+        "evidence_review",
+        "improvement_mechanism",
+        "impairment_review_completed"
+      ],
+      "rank": 9,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "P"
+      "ticker": "TPR"
     },
     {
       "evidence_status": "incomplete",
       "missing": [
+        "independent_price",
         "evidence_review",
-        "organic_growth_check"
+        "improvement_mechanism"
       ],
-      "rank": 13,
-      "retry_on": null,
-      "state": "data_repair",
+      "rank": 11,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
       "ticker": "ELF"
     },
     {
@@ -1116,10 +1111,21 @@
         "evidence_review",
         "improvement_mechanism"
       ],
-      "rank": 15,
+      "rank": 14,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "YUM"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "evidence_review",
+        "organic_growth_check"
+      ],
+      "rank": 17,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "LRCX"
     },
     {
       "evidence_status": "incomplete",
@@ -1139,8 +1145,8 @@
         "evidence_review",
         "improvement_mechanism"
       ],
-      "rank": 20,
-      "retry_on": "2026-12-21",
+      "rank": 19,
+      "retry_on": null,
       "state": "data_repair",
       "ticker": "WST"
     },
@@ -1153,9 +1159,25 @@
         "organic_growth_check"
       ],
       "rank": 23,
-      "retry_on": "2026-12-21",
+      "retry_on": null,
       "state": "data_repair",
       "ticker": "ROST"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 24,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "TTC"
     },
     {
       "evidence_status": "incomplete",
@@ -1167,7 +1189,7 @@
         "impairment_review_completed",
         "plausible_assumptions"
       ],
-      "rank": 24,
+      "rank": 26,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "NVDA"
@@ -1181,36 +1203,9 @@
         "organic_growth_check"
       ],
       "rank": 27,
-      "retry_on": "2026-12-21",
-      "state": "data_repair",
-      "ticker": "TGT"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "awaiting_review:price_quota",
-        "independent_price"
-      ],
-      "rank": 28,
-      "retry_on": "2026-12-21",
-      "state": "in_progress",
-      "ticker": "AMAT"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "scenario_complete",
-        "evidence_review",
-        "improvement_mechanism",
-        "organic_growth_check",
-        "impairment_review_completed",
-        "plausible_assumptions"
-      ],
-      "rank": 31,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "TTC"
+      "ticker": "TGT"
     },
     {
       "evidence_status": "conflict",
@@ -1222,10 +1217,48 @@
         "organic_growth_check",
         "impairment_review_completed"
       ],
-      "rank": 32,
-      "retry_on": "2026-12-21",
-      "state": "in_progress",
+      "rank": 30,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
       "ticker": "NDSN"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 31,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "COLM"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check"
+      ],
+      "rank": 32,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "AAPL"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "awaiting_review:price_quota",
+        "independent_price"
+      ],
+      "rank": 34,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "AMAT"
     },
     {
       "evidence_status": "incomplete",
@@ -1233,7 +1266,7 @@
         "evidence_review",
         "impairment_review_completed"
       ],
-      "rank": 33,
+      "rank": 35,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "FAST"
@@ -1248,22 +1281,7 @@
         "impairment_review_completed",
         "plausible_assumptions"
       ],
-      "rank": 34,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "COLM"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "scenario_complete",
-        "evidence_review",
-        "improvement_mechanism",
-        "impairment_review_completed",
-        "plausible_assumptions"
-      ],
-      "rank": 35,
+      "rank": 38,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "TPC"
@@ -1272,22 +1290,10 @@
       "evidence_status": "incomplete",
       "missing": [
         "evidence_review",
-        "improvement_mechanism",
-        "organic_growth_check"
-      ],
-      "rank": 36,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "AAPL"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "evidence_review",
         "organic_growth_check",
         "impairment_review_completed"
       ],
-      "rank": 38,
+      "rank": 39,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "MANH"
@@ -1312,10 +1318,21 @@
       "evidence_status": "incomplete",
       "missing": [
         "independent_price",
+        "evidence_review"
+      ],
+      "rank": 43,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "ATEN"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
         "evidence_review",
         "organic_growth_check"
       ],
-      "rank": 43,
+      "rank": 44,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "DIOD"
@@ -1323,13 +1340,58 @@
     {
       "evidence_status": "incomplete",
       "missing": [
+        "evidence_review",
+        "organic_growth_check"
+      ],
+      "rank": 45,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "LNTH"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
         "independent_price",
         "evidence_review"
       ],
-      "rank": 44,
+      "rank": 46,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "KO"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review",
+        "improvement_mechanism"
+      ],
+      "rank": 47,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "ATEN"
+      "ticker": "MAS"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
+      "rank": 48,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "CL"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "awaiting_review:price_quota",
+        "independent_price"
+      ],
+      "rank": 49,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "PWR"
     },
     {
       "evidence_status": "conflict",
@@ -1341,7 +1403,7 @@
         "organic_growth_check",
         "impairment_review_completed"
       ],
-      "rank": 46,
+      "rank": 51,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "CTAS"
@@ -1352,101 +1414,10 @@
         "independent_price",
         "evidence_review"
       ],
-      "rank": 47,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "PWR"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "evidence_review",
-        "organic_growth_check"
-      ],
-      "rank": 48,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "LNTH"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review"
-      ],
-      "rank": 49,
-      "retry_on": "2026-12-21",
-      "state": "in_progress",
-      "ticker": "KO"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review",
-        "improvement_mechanism"
-      ],
-      "rank": 51,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "MAS"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review",
-        "improvement_mechanism",
-        "impairment_review_completed"
-      ],
       "rank": 53,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "MOG-A"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review"
-      ],
-      "rank": 54,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "ULTA"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review"
-      ],
-      "rank": 55,
-      "retry_on": "2026-12-21",
-      "state": "data_repair",
       "ticker": "HQY"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review"
-      ],
-      "rank": 56,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "CL"
-    },
-    {
-      "evidence_status": "incomplete",
-      "missing": [
-        "independent_price",
-        "evidence_review"
-      ],
-      "rank": 57,
-      "retry_on": null,
-      "state": "data_repair",
-      "ticker": "MDLZ"
     },
     {
       "evidence_status": "incomplete",
@@ -1459,7 +1430,7 @@
         "impairment_review_completed",
         "plausible_assumptions"
       ],
-      "rank": 58,
+      "rank": 54,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "GEN"
@@ -1474,25 +1445,35 @@
         "impairment_review_completed",
         "plausible_assumptions"
       ],
-      "rank": 59,
+      "rank": 55,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "USFD"
     },
     {
-      "evidence_status": "conflict",
+      "evidence_status": "incomplete",
       "missing": [
         "independent_price",
-        "reconciliation",
         "evidence_review",
         "improvement_mechanism",
-        "organic_growth_check",
         "impairment_review_completed"
       ],
-      "rank": 61,
+      "rank": 56,
       "retry_on": null,
       "state": "data_repair",
-      "ticker": "HAE"
+      "ticker": "MOG-A"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review",
+        "improvement_mechanism"
+      ],
+      "rank": 58,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "BBY"
     },
     {
       "evidence_status": "conflict",
@@ -1504,7 +1485,67 @@
         "organic_growth_check",
         "impairment_review_completed"
       ],
+      "rank": 59,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "HAE"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review",
+        "improvement_mechanism"
+      ],
+      "rank": 60,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "MO"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
       "rank": 62,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "MDLZ"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
+      "rank": 63,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "ULTA"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
+      "rank": 64,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "CVLT"
+    },
+    {
+      "evidence_status": "conflict",
+      "missing": [
+        "independent_price",
+        "reconciliation",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed"
+      ],
+      "rank": 65,
       "retry_on": null,
       "state": "data_repair",
       "ticker": "CSCO"
@@ -1512,13 +1553,177 @@
     {
       "evidence_status": "incomplete",
       "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 68,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "PAYX"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 70,
+      "retry_on": null,
+      "state": "data_repair",
+      "ticker": "GMED"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
         "awaiting_review:price_quota",
         "independent_price"
       ],
-      "rank": 63,
-      "retry_on": "2026-12-21",
+      "rank": 71,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "NXPI"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review",
+        "improvement_mechanism"
+      ],
+      "rank": 72,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "ORLY"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "awaiting_review:price_quota",
+        "independent_price"
+      ],
+      "rank": 73,
+      "retry_on": "2026-12-22",
       "state": "in_progress",
       "ticker": "STRL"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
+      "rank": 74,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "IEX"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 75,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "COST"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 76,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "ADMA"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "evidence_review"
+      ],
+      "rank": 77,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "NSIT"
+    },
+    {
+      "evidence_status": "conflict",
+      "missing": [
+        "independent_price",
+        "reconciliation",
+        "evidence_review",
+        "improvement_mechanism",
+        "organic_growth_check",
+        "impairment_review_completed"
+      ],
+      "rank": 78,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "A"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "independent_price",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 79,
+      "retry_on": "2026-12-22",
+      "state": "data_repair",
+      "ticker": "UNFI"
+    },
+    {
+      "evidence_status": "incomplete",
+      "missing": [
+        "awaiting_review:price_quota",
+        "independent_price"
+      ],
+      "rank": 80,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "DGX"
+    },
+    {
+      "evidence_status": "conflict",
+      "missing": [
+        "independent_price",
+        "reconciliation",
+        "scenario_complete",
+        "evidence_review",
+        "improvement_mechanism",
+        "impairment_review_completed",
+        "plausible_assumptions"
+      ],
+      "rank": 81,
+      "retry_on": "2026-12-22",
+      "state": "in_progress",
+      "ticker": "BJ"
     }
   ]
 }

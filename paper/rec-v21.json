@@ -1,7 +1,7 @@
 {
   "schema": "recommendation-book-public/v1",
   "book": "rec-v21",
-  "generated_at": "2026-12-24T22:30:25Z",
+  "generated_at": "2026-12-25T22:15:38Z",
   "config": {
     "book": "rec-v21",
     "source": "opportunity-v2.1",

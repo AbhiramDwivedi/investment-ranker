@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "quality",
-  "generated_at": "2026-12-24T22:30:25Z",
+  "generated_at": "2026-12-25T22:15:38Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,

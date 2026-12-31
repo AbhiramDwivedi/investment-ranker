@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "opp-v21",
-  "generated_at": "2026-12-30T22:28:48Z",
+  "generated_at": "2026-12-31T22:32:42Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -19,14 +19,14 @@
   },
   "strategy": null,
   "status": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "filled": true,
     "start_capital": 100000,
     "start_date": "2026-09-14",
     "cash": 54218.88,
-    "nav": 94449.55,
+    "nav": 93959.73,
     "benchmark": "SPY",
-    "benchmark_nav": 96441.81,
+    "benchmark_nav": 95622.27,
     "nav_low": null,
     "nav_high": null,
     "unresolved": [],
@@ -37,7 +37,7 @@
   "pending_orders": [],
   "orders": null,
   "positions": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "cash": 54218.88,
     "first_order_date": "2026-09-14",
     "last_fill_date": "2026-12-02",
@@ -408,6 +408,11 @@
         "2026-12-30",
         94449.55,
         96441.81
+      ],
+      [
+        "2026-12-31",
+        93959.73,
+        95622.27
       ]
     ],
     "positions": {
@@ -415,9 +420,9 @@
         "dollars_at_fill": 2176.75,
         "fill_date": "2026-12-02",
         "fill_price_raw": 286.2,
-        "last_price_raw": 291.99,
-        "last_value": 2220.79,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 290.78,
+        "last_value": 2211.58,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2176.75,
@@ -430,9 +435,9 @@
         "dollars_at_fill": 3200.57,
         "fill_date": "2026-11-02",
         "fill_price_raw": 412.85,
-        "last_price_raw": 354.56,
-        "last_value": 2813.84,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 350.52,
+        "last_value": 2781.78,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2822.92,
@@ -450,9 +455,9 @@
         "dollars_at_fill": 2226.42,
         "fill_date": "2026-12-02",
         "fill_price_raw": 56.87,
-        "last_price_raw": 58.43,
-        "last_value": 2287.49,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 57.06,
+        "last_value": 2233.86,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2226.42,
@@ -465,9 +470,9 @@
         "dollars_at_fill": 2105.61,
         "fill_date": "2026-12-02",
         "fill_price_raw": 119.99,
-        "last_price_raw": 96.26,
-        "last_value": 1689.19,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 95.95,
+        "last_value": 1683.75,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2105.61,
@@ -480,9 +485,9 @@
         "dollars_at_fill": 2805.85,
         "fill_date": "2026-09-15",
         "fill_price_raw": 236.07,
-        "last_price_raw": 165.23,
-        "last_value": 2001.11,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 165.07,
+        "last_value": 1999.17,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2309.93,
@@ -505,9 +510,9 @@
         "dollars_at_fill": 1917.67,
         "fill_date": "2026-12-02",
         "fill_price_raw": 81.24,
-        "last_price_raw": 71.07,
-        "last_value": 1677.61,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 69.6,
+        "last_value": 1642.91,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 1917.67,
@@ -520,9 +525,9 @@
         "dollars_at_fill": 4147.85,
         "fill_date": "2026-09-15",
         "fill_price_raw": 270.87,
-        "last_price_raw": 175.84,
-        "last_value": 2941.35,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 172.29,
+        "last_value": 2881.96,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2427.17,
@@ -545,9 +550,9 @@
         "dollars_at_fill": 947.71,
         "fill_date": "2026-12-02",
         "fill_price_raw": 167.55,
-        "last_price_raw": 206.05,
-        "last_value": 1165.48,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 202.35,
+        "last_value": 1144.55,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 947.71,
@@ -560,9 +565,9 @@
         "dollars_at_fill": 3750.51,
         "fill_date": "2026-09-15",
         "fill_price_raw": 212.17,
-        "last_price_raw": 136.67,
-        "last_value": 2607.3,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 134.85,
+        "last_value": 2572.58,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2691.95,
@@ -585,9 +590,9 @@
         "dollars_at_fill": 2601.5,
         "fill_date": "2026-11-02",
         "fill_price_raw": 266.04,
-        "last_price_raw": 253.87,
-        "last_value": 2494.3,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 251.19,
+        "last_value": 2467.96,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2490.79,
@@ -605,9 +610,9 @@
         "dollars_at_fill": 2752.03,
         "fill_date": "2026-11-02",
         "fill_price_raw": 207.6,
-        "last_price_raw": 256.69,
-        "last_value": 3402.79,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 250.96,
+        "last_value": 3326.83,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2752.03,
@@ -620,9 +625,9 @@
         "dollars_at_fill": 3635.23,
         "fill_date": "2026-09-15",
         "fill_price_raw": 226.26,
-        "last_price_raw": 196.21,
-        "last_value": 3159.57,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 195.49,
+        "last_value": 3147.98,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 3635.23,
@@ -635,9 +640,9 @@
         "dollars_at_fill": 4052.59,
         "fill_date": "2026-09-15",
         "fill_price_raw": 332.85,
-        "last_price_raw": 217.18,
-        "last_value": 2923.31,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 215.25,
+        "last_value": 2897.33,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 2573.46,
@@ -660,9 +665,9 @@
         "dollars_at_fill": 1855.72,
         "fill_date": "2026-09-15",
         "fill_price_raw": 117.11,
-        "last_price_raw": 132.41,
-        "last_value": 2104.93,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 132.15,
+        "last_value": 2100.79,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 1824.9,
@@ -680,9 +685,9 @@
         "dollars_at_fill": 4052.87,
         "fill_date": "2026-11-02",
         "fill_price_raw": 302.02,
-        "last_price_raw": 287.08,
-        "last_value": 3865.37,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 283.62,
+        "last_value": 3818.78,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 3826.29,
@@ -700,9 +705,9 @@
         "dollars_at_fill": 3023.12,
         "fill_date": "2026-12-02",
         "fill_price_raw": 366.18,
-        "last_price_raw": 348.39,
-        "last_value": 2876.25,
-        "last_value_date": "2026-12-30",
+        "last_price_raw": 342.67,
+        "last_value": 2829.03,
+        "last_value_date": "2026-12-31",
         "lots": [
           {
             "dollars_at_fill": 3023.12,

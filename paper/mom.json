@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "mom",
-  "generated_at": "2026-12-31T22:32:42Z",
+  "generated_at": "2027-01-01T22:15:48Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -25,7 +25,7 @@
     "start_capital": 100000,
     "start_date": "2026-09-11",
     "cash": 0.06,
-    "nav": 89680.2,
+    "nav": 89686.59,
     "benchmark": "SPY",
     "benchmark_nav": 95195.64,
     "nav_low": null,
@@ -417,7 +417,7 @@
       ],
       [
         "2026-12-31",
-        89680.2,
+        89686.59,
         95195.64
       ]
     ],
@@ -782,7 +782,7 @@
         "fill_date": "2026-12-02",
         "fill_price_raw": 258.73,
         "last_price_raw": 273.97,
-        "last_value": 3060.37,
+        "last_value": 3066.76,
         "last_value_date": "2026-12-31",
         "lots": [
           {

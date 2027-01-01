@@ -1,5 +1,251 @@
 {
-  "reason": "the evaluation file has not been written yet",
-  "schema": "ai-books-evaluation-unavailable/v1",
-  "shown": false
+  "as_of": "2026-12-31",
+  "checkpoints": {
+    "six_month": {
+      "condition_states": [
+        "holds",
+        "does_not_hold",
+        "indeterminate",
+        "unavailable",
+        "not_evaluable"
+      ],
+      "date": "2027-05-28",
+      "rule": "A book behind both SPY and QQQ is retired, not tuned. Book B is also retired if ai-overlay-ew trails ai-overlay-top15.",
+      "status": "not_reached",
+      "uncertain_mark_policy": "A condition on a book's value is decided at both ends of the value's range: it holds or fails only when it does so at the low and the high bound, and is indeterminate otherwise."
+    },
+    "twelve_month": {
+      "condition_states": [
+        "holds",
+        "does_not_hold",
+        "indeterminate",
+        "unavailable",
+        "not_evaluable"
+      ],
+      "date": "2027-11-30",
+      "rule": "The earliest real-money conversation opens only if all three hold for that book: NAV ahead of SPY after costs, the selection measure ahead of its control, and a positive pooled 3-month forecast rank correlation. Meeting them is not proof of skill; the investor decides.",
+      "status": "not_reached",
+      "uncertain_mark_policy": "A condition on a book's value is decided at both ends of the value's range: it holds or fails only when it does so at the low and the high bound, and is indeterminate otherwise."
+    }
+  },
+  "contract": "docs/AI-BOOKS.md",
+  "cycles": [
+    {
+      "books": {
+        "ai-overlay": "missed",
+        "ai-overlay-ew": "missed",
+        "ai-overlay-top15": "missed",
+        "ai-pick": "missed",
+        "ai-pick-ew": "missed"
+      },
+      "fill_session": "2026-12-01",
+      "forecast_problems": [],
+      "forecast_rows": 0,
+      "forecasts_scored": 0,
+      "handoff": "missed",
+      "session": "2026-11-30"
+    },
+    {
+      "books": {
+        "ai-overlay": "orders_created",
+        "ai-overlay-ew": "orders_created",
+        "ai-overlay-top15": "orders_created",
+        "ai-pick": "orders_created",
+        "ai-pick-ew": "orders_created"
+      },
+      "fill_session": "2027-01-04",
+      "forecast_problems": [],
+      "forecast_rows": 76,
+      "forecasts_scored": 73,
+      "handoff": "handed_off",
+      "session": "2026-12-31"
+    }
+  ],
+  "diagnostics": [
+    {
+      "book": "ai-pick",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2027-02-04",
+      "traded": true,
+      "window": "1m"
+    },
+    {
+      "book": "ai-pick",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2027-04-05",
+      "traded": true,
+      "window": "3m"
+    },
+    {
+      "book": "ai-pick",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2028-01-04",
+      "traded": true,
+      "window": "12m"
+    },
+    {
+      "book": "ai-overlay",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2027-02-04",
+      "traded": true,
+      "window": "1m"
+    },
+    {
+      "book": "ai-overlay",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2027-04-05",
+      "traded": true,
+      "window": "3m"
+    },
+    {
+      "book": "ai-overlay",
+      "costs": "none",
+      "from": "2027-01-04",
+      "matured": false,
+      "pool_names": 40,
+      "session": "2026-12-31",
+      "to": "2028-01-04",
+      "traded": true,
+      "window": "12m"
+    }
+  ],
+  "forecasts": {
+    "as_of": "2026-12-31",
+    "horizons": {
+      "12m": {
+        "by_pool": null,
+        "cohorts": [
+          {
+            "fill_session": "2027-01-04",
+            "matured": false,
+            "matures": "2028-01-04",
+            "session": "2026-12-31"
+          }
+        ],
+        "matured_cohorts": 0,
+        "months": 12,
+        "pooled": null
+      },
+      "3m": {
+        "by_pool": null,
+        "cohorts": [
+          {
+            "fill_session": "2027-01-04",
+            "matured": false,
+            "matures": "2027-04-05",
+            "session": "2026-12-31"
+          }
+        ],
+        "matured_cohorts": 0,
+        "months": 3,
+        "pooled": null
+      }
+    },
+    "independence_note": "A name researched in more than one month appears in each of those cohorts, and names in one cohort share the same market, so the observations are not independent.",
+    "maturity_rule": "first NYSE session on or after the fill session plus the horizon in calendar months; realized is name minus SPY total return"
+  },
+  "model": "claude-opus-5-5",
+  "notes": [],
+  "panel_last_date": "2026-12-31",
+  "portfolio": {
+    "ai-overlay": {
+      "actual_start": "2026-12-01",
+      "book": "ai-overlay",
+      "problems": [],
+      "reason": "ai-overlay's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "start": "2026-11-30",
+      "status": "nonconforming"
+    },
+    "ai-pick": {
+      "actual_start": "2026-12-01",
+      "book": "ai-pick",
+      "problems": [],
+      "reason": "ai-pick's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "start": "2026-11-30",
+      "status": "nonconforming"
+    }
+  },
+  "prompts": {
+    "research": "ai-books-research/v1",
+    "review": "ai-books-review/v1",
+    "screen": "ai-books-screen/v1"
+  },
+  "registered_start": "2026-11-30",
+  "schema": "ai-books-evaluation/v2",
+  "selection": {
+    "ai-overlay": {
+      "book": "ai-overlay-ew",
+      "book_costs": "after costs",
+      "book_return": null,
+      "book_status": "nonconforming",
+      "book_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-overlay-ew",
+        "problems": [],
+        "reason": "ai-overlay-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "control": "ai-overlay-top15",
+      "control_costs": "after costs",
+      "control_return": null,
+      "control_status": "nonconforming",
+      "control_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-overlay-top15",
+        "problems": [],
+        "reason": "ai-overlay-top15's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "difference": null,
+      "endpoint": null,
+      "measure": "ai-overlay-ew against ai-overlay-top15",
+      "reason": "ai-overlay-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated); ai-overlay-top15's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "status": "nonconforming"
+    },
+    "ai-pick": {
+      "book": "ai-pick-ew",
+      "book_costs": "after costs",
+      "book_return": null,
+      "book_status": "nonconforming",
+      "book_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-pick-ew",
+        "problems": [],
+        "reason": "ai-pick-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "control": "equal-weight frozen universe, rebalanced at the book's fill closes, no costs",
+      "control_costs": "none",
+      "control_return": null,
+      "difference": null,
+      "endpoint": null,
+      "measure": "ai-pick-ew against the equal-weight frozen universe",
+      "reason": "ai-pick-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "status": "nonconforming"
+    }
+  },
+  "status": "running"
 }

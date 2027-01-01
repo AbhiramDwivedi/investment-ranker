@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "ai-pick",
-  "generated_at": "2026-12-31T22:32:42Z",
+  "generated_at": "2027-01-01T22:15:48Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -35,13 +35,233 @@
     "unresolved": [],
     "performance_status": "eligible",
     "performance_status_reasons": [],
-    "pending_orders": 0
+    "pending_orders": 15
   },
-  "pending_orders": [],
-  "orders": null,
+  "pending_orders": [
+    {
+      "ticker": "ADBE",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "AMAT",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "BKNG",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "CRUS",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "CTSH",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "CVS",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "DELL",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "ELV",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "EXPE",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "FICO",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "GDDY",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "GEN",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "INTU",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "LRCX",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "NTNX",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    }
+  ],
+  "orders": {
+    "as_of": "2026-12-31",
+    "order_date": "2026-12-31",
+    "strategy": "ai-pick",
+    "targets": [
+      {
+        "place": 1,
+        "ticker": "ADBE",
+        "weight": 0.1
+      },
+      {
+        "place": 2,
+        "ticker": "DELL",
+        "weight": 0.1
+      },
+      {
+        "place": 3,
+        "ticker": "EXPE",
+        "weight": 0.1
+      },
+      {
+        "place": 4,
+        "ticker": "FICO",
+        "weight": 0.08
+      },
+      {
+        "place": 5,
+        "ticker": "INTU",
+        "weight": 0.08
+      },
+      {
+        "place": 6,
+        "ticker": "CVS",
+        "weight": 0.08
+      },
+      {
+        "place": 7,
+        "ticker": "CRUS",
+        "weight": 0.06
+      },
+      {
+        "place": 8,
+        "ticker": "CTSH",
+        "weight": 0.06
+      },
+      {
+        "place": 9,
+        "ticker": "GDDY",
+        "weight": 0.06
+      },
+      {
+        "place": 10,
+        "ticker": "LRCX",
+        "weight": 0.06
+      },
+      {
+        "place": 11,
+        "ticker": "NTNX",
+        "weight": 0.04
+      },
+      {
+        "place": 12,
+        "ticker": "AMAT",
+        "weight": 0.04
+      },
+      {
+        "place": 13,
+        "ticker": "BKNG",
+        "weight": 0.04
+      },
+      {
+        "place": 14,
+        "ticker": "ELV",
+        "weight": 0.04
+      },
+      {
+        "place": 15,
+        "ticker": "GEN",
+        "weight": 0.04
+      }
+    ]
+  },
   "positions": {
     "as_of": "2026-12-31",
     "cash": 100000.0,
+    "first_order_date": "2026-12-31",
+    "last_order_date": "2026-12-31",
+    "last_rebalance_date": "2026-12-31",
     "nav_history": [
       [
         "2026-12-01",
@@ -161,7 +381,37 @@
   "ledger": [],
   "desk_notes": [],
   "evaluation": {
-    "shown": false,
-    "reason": "the evaluation file has not been written yet"
+    "shown": true,
+    "as_of": "2026-12-31",
+    "portfolio": {
+      "actual_start": "2026-12-01",
+      "book": "ai-pick",
+      "problems": [],
+      "reason": "ai-pick's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "start": "2026-11-30",
+      "status": "nonconforming"
+    },
+    "selection": {
+      "book": "ai-pick-ew",
+      "book_costs": "after costs",
+      "book_return": null,
+      "book_status": "nonconforming",
+      "book_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-pick-ew",
+        "problems": [],
+        "reason": "ai-pick-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "control": "equal-weight frozen universe, rebalanced at the book's fill closes, no costs",
+      "control_costs": "none",
+      "control_return": null,
+      "difference": null,
+      "endpoint": null,
+      "measure": "ai-pick-ew against the equal-weight frozen universe",
+      "reason": "ai-pick-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "status": "nonconforming"
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": "paper-book-public/v1",
   "book": "ai-overlay",
-  "generated_at": "2026-12-31T22:32:42Z",
+  "generated_at": "2027-01-01T22:15:48Z",
   "config": {
     "benchmark": "SPY",
     "cost_bps": 10,
@@ -35,13 +35,233 @@
     "unresolved": [],
     "performance_status": "eligible",
     "performance_status_reasons": [],
-    "pending_orders": 0
+    "pending_orders": 15
   },
-  "pending_orders": [],
-  "orders": null,
+  "pending_orders": [
+    {
+      "ticker": "DELL",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "FIVE",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "FORM",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "LRCX",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "MANH",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "MRVL",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "PAYC",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "POWL",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "ROST",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "TER",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.1,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "TPC",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.06,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "TTC",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "TXN",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "VIAV",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.08,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    },
+    {
+      "ticker": "YUM",
+      "name": null,
+      "side": "buy",
+      "target_weight": 0.04,
+      "order_session": "2026-12-31",
+      "fills_at_close": "2027-01-04",
+      "note": ""
+    }
+  ],
+  "orders": {
+    "as_of": "2026-12-31",
+    "order_date": "2026-12-31",
+    "strategy": "ai-overlay",
+    "targets": [
+      {
+        "place": 1,
+        "ticker": "DELL",
+        "weight": 0.1
+      },
+      {
+        "place": 2,
+        "ticker": "TER",
+        "weight": 0.1
+      },
+      {
+        "place": 3,
+        "ticker": "FIVE",
+        "weight": 0.1
+      },
+      {
+        "place": 4,
+        "ticker": "VIAV",
+        "weight": 0.08
+      },
+      {
+        "place": 5,
+        "ticker": "LRCX",
+        "weight": 0.08
+      },
+      {
+        "place": 6,
+        "ticker": "MRVL",
+        "weight": 0.08
+      },
+      {
+        "place": 7,
+        "ticker": "PAYC",
+        "weight": 0.06
+      },
+      {
+        "place": 8,
+        "ticker": "POWL",
+        "weight": 0.06
+      },
+      {
+        "place": 9,
+        "ticker": "FORM",
+        "weight": 0.06
+      },
+      {
+        "place": 10,
+        "ticker": "TPC",
+        "weight": 0.06
+      },
+      {
+        "place": 11,
+        "ticker": "TTC",
+        "weight": 0.04
+      },
+      {
+        "place": 12,
+        "ticker": "TXN",
+        "weight": 0.04
+      },
+      {
+        "place": 13,
+        "ticker": "ROST",
+        "weight": 0.04
+      },
+      {
+        "place": 14,
+        "ticker": "MANH",
+        "weight": 0.04
+      },
+      {
+        "place": 15,
+        "ticker": "YUM",
+        "weight": 0.04
+      }
+    ]
+  },
   "positions": {
     "as_of": "2026-12-31",
     "cash": 100000.0,
+    "first_order_date": "2026-12-31",
+    "last_order_date": "2026-12-31",
+    "last_rebalance_date": "2026-12-31",
     "nav_history": [
       [
         "2026-12-01",
@@ -161,7 +381,46 @@
   "ledger": [],
   "desk_notes": [],
   "evaluation": {
-    "shown": false,
-    "reason": "the evaluation file has not been written yet"
+    "shown": true,
+    "as_of": "2026-12-31",
+    "portfolio": {
+      "actual_start": "2026-12-01",
+      "book": "ai-overlay",
+      "problems": [],
+      "reason": "ai-overlay's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "start": "2026-11-30",
+      "status": "nonconforming"
+    },
+    "selection": {
+      "book": "ai-overlay-ew",
+      "book_costs": "after costs",
+      "book_return": null,
+      "book_status": "nonconforming",
+      "book_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-overlay-ew",
+        "problems": [],
+        "reason": "ai-overlay-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "control": "ai-overlay-top15",
+      "control_costs": "after costs",
+      "control_return": null,
+      "control_status": "nonconforming",
+      "control_track": {
+        "actual_start": "2026-12-01",
+        "book": "ai-overlay-top15",
+        "problems": [],
+        "reason": "ai-overlay-top15's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+        "start": "2026-11-30",
+        "status": "nonconforming"
+      },
+      "difference": null,
+      "endpoint": null,
+      "measure": "ai-overlay-ew against ai-overlay-top15",
+      "reason": "ai-overlay-ew's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated); ai-overlay-top15's paper track starts at the 2026-12-01 close, not the registered 2026-11-30 close, so its registered measures are not computed (nothing is backdated)",
+      "status": "nonconforming"
+    }
   }
 }
